@@ -2171,10 +2171,24 @@ zdikply1st
 	movk	1,a4			;Set new # times last plyr scored
 
 zdiksavefire
-	move	@tmfire2_team,a14	;two team fires: the scoring team keeps its fire,
-	jrn	zdikdualx		; the other one goes out
+	move	@tmfire2_team,a14	;two team fires: only an ALLEY-OOP (or double dunk) puts out the
+	jrn	zdikdualx		; other team's fire (the scorer keeps its own)
+	cmpi	ALLEYOOP1_SEQ,a6
+	jrlo	zdikdnseq
+	cmpi	ALLEYOOP14_SEQ,a6
+	jrls	zdikdoop
+zdikdnseq
+	cmpi	DDUNK_RECV_SEQ,a6	;a double dunk is an alley-oop too
+	jreq	zdikdoop
+	move	@was_alley_shot,a14
+	jrz	zdikdualx		;not an alley-oop: both fires stay lit
+zdikdoop
+	move	@tmfire2_team,a14
 	cmp	a2,a14
 	jrne	zdikdual1
+	move	@injfire_team,a14	;the other fire is an INJURY (unlimited) fire:
+	jrnn	zdikdualx		; it can't be put out, both stay lit
+	move	@tmfire2_team,a14
 	move	a14,a5			;second fire's team scored: it takes over
 	movk	TMFIRE_MINCNT,a7
 zdikdual1
@@ -3077,6 +3091,9 @@ udhxlanding
 
 	move	@gmqrtr,a0
 	jrnz	udhxokr
+	move	@game_rules,a0		;GAME TO 21: frozen clock, keep rebound speech
+	cmpi	7,a0
+	jreq	udhxokr
 	move	@game_time,a0,L
 	cmpi	02050400H,a0
 	jrgt	udhxnor
@@ -4710,7 +4727,9 @@ rlpnot5	cmpi	6,a14
 	jrz	rlpx
 	addk	1,a1
 	jruc	rlpx
-rlpnot6	cmpi	3,a14
+rlpnot6	cmpi	7,a14			;GAME TO 21: 2s and 3s as shot
+	jreq	rlpx
+	cmpi	3,a14
 	jrne	rlpdunk
 	move	*a0(plyr_seq),a2	;OOP CITY: alley-oops 4, double dunks 4
 	cmpi	DDUNK_RECV_SEQ,a2

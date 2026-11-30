@@ -826,14 +826,14 @@ SBO	MOVI	1,A1			;DRAW A BOX TO HOLD 1 LINE
 
 *	THE ABOVE 2 CALLS SHOULD CREATE A BOX LIKE:
 *
-*		     ษอออออออออออออออออออป
-*		     บ	   U.S.A. 1	 บ
-*		     บอออออออออออออออออออน
-*		     บ 1 COIN / 1 CREDIT บ
-*		     บ			 บ
-*		     บ			 บ
-*		     บ 25c   $1.00   25c บ
-*		     ศอออออออออออออออออออผ
+*		     ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป
+*		     ๏ฟฝ	   U.S.A. 1	 ๏ฟฝ
+*		     ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอน
+*		     ๏ฟฝ 1 COIN / 1 CREDIT ๏ฟฝ
+*		     ๏ฟฝ			 ๏ฟฝ
+*		     ๏ฟฝ			 ๏ฟฝ
+*		     ๏ฟฝ 25c   $1.00   25c ๏ฟฝ
+*		     ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ
 *
 *		 A10 HAS THE PLACE TO PLOT THE TITLE LINE.
 *
@@ -1112,31 +1112,31 @@ PRINT_SMALL_LINE
 *
 *	 THE FORMAT IS AS FOLLOWS:
 *
-*    ษอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออป
-*    บ			A D J U S T M E N T    M E N U			 บ
-*    บ			     NBA  REVISION  1.4				 บ
-*    ศอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออผ
-*    ษอออออออออออออออออออออออออออออป  ษออออออออออออออออออออออออออออออออออป
-*    บ	 SELECT BLAH BLAH BLAH	   บ  บ 	 GAME DIFFICULTY	 บ
-*    ศอออออออออออออออออออออออออออออผ  ศออออออออออออออออออออออออออออออออออผ
-*    ษอออออออออออออออออออออออออออออป  ษออออออออออออออออออออออออออออออออออป
-*    บ				   บ  บ  THIS CONTROLS THE OVERALL	 บ
-*    บ	      GAME  PRICING	   บ  บ  DIFFICULTY OF GAME PLAY.	 บ
-*    บ=======GAME DIFFICULTY=======บ  บ 				 บ
-*    บ	     LIVES PER PLAY	   บ  บ  RANGE OF SETTINGS:  1-9	 บ
-*    บ	   POWER-UPS PER PLAY	   บ  บ 				 บ
-*    บ	     EXTRA MAN EVERY	   บ  บ  EASIEST SETTING: 1		 บ
-*    บ	     LAST EXTRA MAN	   บ  บ  HARDEST SETTING: 9		 บ
-*    บ	   ATTRACT-MODE SOUND	   บ  บ  FACTORY SETTING: 3		 บ
-*    บ	  AUTO HIGH SCORE RESET    บ  ศออออออออออออออออออออออออออออออออออผ
-*    บ	     VIOLENCE LEVEL	   บ
-*    บ	  RETURN TO MAIN MENU	   บ
-*    บ				   บ
-*    บ				   บ  ษออออออออออออออออออออออออออออออออออป
-*    บ				   บ  บ 				 บ
-*    บ				   บ  บ 	 9 - EXTRA HARD 	 บ
-*    บ				   บ  บ 				 บ
-*    ศอออออออออออออออออออออออออออออผ  ศออออออออออออออออออออออออออออออออออผ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป
+*    ๏ฟฝ			A D J U S T M E N T    M E N U			 ๏ฟฝ
+*    ๏ฟฝ			     NBA  REVISION  1.4				 ๏ฟฝ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป
+*    ๏ฟฝ	 SELECT BLAH BLAH BLAH	   ๏ฟฝ  ๏ฟฝ 	 GAME DIFFICULTY	 ๏ฟฝ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป
+*    ๏ฟฝ				   ๏ฟฝ  ๏ฟฝ  THIS CONTROLS THE OVERALL	 ๏ฟฝ
+*    ๏ฟฝ	      GAME  PRICING	   ๏ฟฝ  ๏ฟฝ  DIFFICULTY OF GAME PLAY.	 ๏ฟฝ
+*    ๏ฟฝ=======GAME DIFFICULTY=======๏ฟฝ  ๏ฟฝ 				 ๏ฟฝ
+*    ๏ฟฝ	     LIVES PER PLAY	   ๏ฟฝ  ๏ฟฝ  RANGE OF SETTINGS:  1-9	 ๏ฟฝ
+*    ๏ฟฝ	   POWER-UPS PER PLAY	   ๏ฟฝ  ๏ฟฝ 				 ๏ฟฝ
+*    ๏ฟฝ	     EXTRA MAN EVERY	   ๏ฟฝ  ๏ฟฝ  EASIEST SETTING: 1		 ๏ฟฝ
+*    ๏ฟฝ	     LAST EXTRA MAN	   ๏ฟฝ  ๏ฟฝ  HARDEST SETTING: 9		 ๏ฟฝ
+*    ๏ฟฝ	   ATTRACT-MODE SOUND	   ๏ฟฝ  ๏ฟฝ  FACTORY SETTING: 3		 ๏ฟฝ
+*    ๏ฟฝ	  AUTO HIGH SCORE RESET    ๏ฟฝ  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ
+*    ๏ฟฝ	     VIOLENCE LEVEL	   ๏ฟฝ
+*    ๏ฟฝ	  RETURN TO MAIN MENU	   ๏ฟฝ
+*    ๏ฟฝ				   ๏ฟฝ
+*    ๏ฟฝ				   ๏ฟฝ  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอป
+*    ๏ฟฝ				   ๏ฟฝ  ๏ฟฝ 				 ๏ฟฝ
+*    ๏ฟฝ				   ๏ฟฝ  ๏ฟฝ 	 9 - EXTRA HARD 	 ๏ฟฝ
+*    ๏ฟฝ				   ๏ฟฝ  ๏ฟฝ 				 ๏ฟฝ
+*    ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ  ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝ๏ฟฝอผ
 *
 *
 *	ON ENTRY....A1 POINTS AT THE 3 WORDS FOR CURRENT
@@ -1937,7 +1937,7 @@ DO_HUGE:
 	.LONG	HELP_HUGE	     ;POINTER TO HELP MESSAGES FOR RIGHT SIDE
 	.WORD	ADJHUGE	 	     ;CMOS ADJUSTMENT WE'RE SETTING
 	.LONG	1		     ;MINIMUM VALUE (1 = NORMAL)
-	.LONG	8		     ;MAXIMUM VALUE (8 = RANDOM)
+	.LONG	9		     ;MAXIMUM VALUE (9 = RANDOM)
 	.LONG	1		     ;MOVE UP AND DOWN BY 1'S
 	.LONG	0		     ;DON'T SUB ZERO FOR ANY
 	.LONG	LIST_1LINE	     ;MESSAGE LIST USED FOR VALUES.
@@ -3723,7 +3723,9 @@ RULE_N6	.string "STREET BALL",0
 	.even
 RULE_N7	.string "IN THE ZONE",0
 	.even
-RULE_N8	.string "RANDOM",0
+RULE_N8	.string "GAME TO 21",0
+	.even
+RULE_N9	.string "RANDOM",0
 	.even
 LIST_SUPERRB
 	.long	RB_MAX,RB_NORM,RB_NONE
@@ -3734,7 +3736,7 @@ RB_NORM	.string	"NORMAL",0
 RB_NONE	.string	"NONE",0
 	.even
 LIST_RULES
-	.long	RULE_N1,RULE_N2,RULE_N3,RULE_N4,RULE_N5,RULE_N6,RULE_N7,RULE_N8
+	.long	RULE_N1,RULE_N2,RULE_N3,RULE_N4,RULE_N5,RULE_N6,RULE_N7,RULE_N8,RULE_N9
 	.even
 
 HSPOT_0	.string "ENABLE OR DISABLE HOTSPOT",0

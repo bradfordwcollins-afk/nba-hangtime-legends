@@ -1568,7 +1568,7 @@ xo
 	movk	SCOREBRD_Y+2,a1
 	jruc	prt_cr
 freep
-	.ref	game_rules,RULPL0,RULPL1,RULPL2,RULPL3,RULPL4,RULPL5,RULPL6
+	.ref	game_rules,RULPL0,RULPL1,RULPL2,RULPL3,RULPL4,RULPL5,RULPL6,RULPL7
 	move	@game_rules,a2		;GAME RULES plate instead of FREE PLAY
 	sll	5,a2
 	addi	rulpl_t,a2
@@ -1588,7 +1588,7 @@ prt_cr
 	PULL	a8,a9
 	rets
 
-rulpl_t	.long	RULPL0,RULPL1,RULPL2,RULPL3,RULPL4,RULPL5,RULPL6
+rulpl_t	.long	RULPL0,RULPL1,RULPL2,RULPL3,RULPL4,RULPL5,RULPL6,RULPL7
 
 vqhvcreds	.long	CRED_00,CRED_00+9*16*01,CRED_00+9*16*02,CRED_00+9*16*03,CRED_00+9*16*04
 	.long	CRED_00+9*16*05,CRED_00+9*16*06,CRED_00+9*16*07,CRED_00+9*16*08,CRED_00+9*16*09
@@ -1673,6 +1673,23 @@ vqhvlp1a	SLEEPK	1
 	jruc	vqhvlp1a			;Debug - no time clk on
 	.endif
 
+	move	@game_rules,a0		;GAME TO 21: no game clock - first team to 21 wins
+	cmpi	7,a0
+	jrne	vqhv21x
+	move	@GAMSTATE,a0		;(not in the attract-mode demo)
+	cmpi	INAMODE,a0
+	jreq	vqhv21x
+	move	@scores,a0
+	cmpi	21,a0
+	jrhs	vqhv21win
+	move	@scores+16,a0
+	cmpi	21,a0
+	jrlo	vqhvlp1a		;nobody there yet: clock stays frozen
+vqhv21win
+	movk	3,a0			;end it as the 4th quarter: final
+	move	a0,@gmqrtr
+	jruc	vqhvqtrend
+vqhv21x
 	move	@clock_active,a0	;Clk stopped (inbounding)? Yes if !0
 	jrnz	vqhvlp1a
 
@@ -3060,9 +3077,12 @@ tie_eqrtrt
 	movi	tmfireid,a0
 	cmp	a9,a14
 	jreq	kugnifone		;the INJURY FIRE team
-	move	@injfire_all,a14
-	jrz	kugnifdie		;other team can't go on fire
 	movi	tmfire2id,a0		;BOTH TEAMS: the second team
+	move	@injfire_all,a14
+	jrnz	kugnifone
+	move	@tmfire2_team,a14	;its Team Zone coin fire (next to the INJURY FIRE)
+	cmp	a9,a14
+	jrne	kugnifdie		;otherwise the other team can't go on fire
 kugnifone
 	movi	0FFFFH,a1
 	calla	EXISTP

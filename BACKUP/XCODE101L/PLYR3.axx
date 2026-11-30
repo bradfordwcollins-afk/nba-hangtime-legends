@@ -2636,14 +2636,7 @@ cnmyd5l_t	.word	2-1
 
 
 ;Small heads!
-	.def	Gug_h		
-	.def	BEdwrds_h
-	.def	Brown_h
-	.def	KAnderson_h
-	.def	Willis_h
 	.def	Mourn_h
-	.def	Kukoc_h
-	.def	Jack_h	
 	.def	Mash_h	
 	.def	Dumars_h
 	.def	Rodman_h
@@ -2671,9 +2664,6 @@ cnmyd5l_t	.word	2-1
 
 	.def	Robertson_h
 	.def	Chapman_h
-	.def	Lang_h
-	.def	Scott_h
-	.def	Webb_h
 ;	.def	MJohnson_h
 	.def	Ruffin_h
 
@@ -2681,12 +2671,6 @@ Robertson_h
 	HDMAC	Robertsn1
 Chapman_h
 	HDMAC	Chapman1
-Lang_h
-	HDMAC	Lang1
-Scott_h
-	HDMAC	Scott1
-Webb_h
-	HDMAC	Webb1
 ;MJohnson_h
 ;	HDMAC	MJohnson1
 Ruffin_h
@@ -2694,22 +2678,8 @@ Ruffin_h
 
 
 
-Gug_h		
-	HDMAC	gug1
-BEdwrds_h
-	HDMAC	BEdwrd1
-Brown_h
-	HDMAC	BROWN1
-KAnderson_h
-	HDMAC	K_AND1
-Willis_h
-	HDMAC	WILLIS1
 Mourn_h
 	HDMAC	MOURN1
-Kukoc_h
-	HDMAC	KUKOC1
-Jack_h	
-	HDMAC	JACK1
 Mash_h	
 	HDMAC	MASH1
 Dumars_h

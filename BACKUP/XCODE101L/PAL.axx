@@ -87,6 +87,7 @@
 	.def	TERM_P
 	.def	GIAN_P
 	.def	KAR_P
+	.def	XWLT_P
 	.def	STC_P
 	.def	KDU_P
 	.def	LBJ_P

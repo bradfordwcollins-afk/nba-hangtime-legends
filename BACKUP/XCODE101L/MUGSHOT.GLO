@@ -647,6 +647,10 @@
 	.global	XTMA_MUG
 	.globl	XMOR_MUGP
 	.global	XMOR_MUG
+	.globl	XHOL_MUGP
+	.global	XHOL_MUG
+	.globl	XDWE_MUGP
+	.global	XDWE_MUG
 	.globl	XMGA_MUGP
 	.global	XMGA_MUG
 	.globl	XBAN_MUGP
@@ -719,3 +723,7 @@
 	.global	T_ROCKS_L
 	.globl	LGP_WAS
 	.global	T_BULTS_L
+	.globl	LGP_DRM
+	.global	T_DREAM_L
+	.globl	LGP_NOP
+	.global	T_PELS_L

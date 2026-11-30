@@ -2561,6 +2561,10 @@ zmnqok
 
 	move	@gmqrtr,a0
 	jrnz	zmnqs1
+	.ref	game_rules
+	move	@game_rules,a0		;GAME TO 21: clock is frozen at the start, so skip the jump-ball guard
+	cmpi	7,a0
+	jreq	zmnqs1
 
 	move	@game_time,a0,L
 ;This check is here because we don't want accidental elbows when people

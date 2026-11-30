@@ -77,7 +77,6 @@
 	.ref	scale75_t,scale75et_t,scale75t_t,scale75f_t,scale75ef_t
 	.ref	scale76_t,scale76et_t,scale76t_t,scale76f_t,scale76ef_t
 	.ref	team_city_tbl
-	.ref	Brown_h
 	.ref	player1_data,player2_data,player3_data,player4_data
 	.ref	ply_city_tbl
 	.ref	plr_heads_small

@@ -88,6 +88,22 @@
 	.global	FRAZIER
 	.global	JORDAN_NP
 	.global	RANDOL_NP
+	.global	DT_JORDAN
+	.global	DT_MAGIC
+	.global	DT_BIRD
+	.global	DT_BARKLEY
+	.global	DT_EWING
+	.global	city_drm
+	.global	DREAM
+	.global	DWEST
+	.global	HOLIDAY
+	.global	city_nop
+	.global	NOLA
+	.global	city_mem
+	.global	MEMPH
+	.global	city_bkn
+	.global	BRKLN
+	.global	PRESSRAND
 	.global	BARKLEY
 	.global	PORTER
 	.global	MAJERLE
