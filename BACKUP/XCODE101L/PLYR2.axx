@@ -4798,6 +4798,7 @@ sqinjx
 * Sequence - Change into fire pal
 
 	.bss	fire_keep,4*64		;per plyr: *body pal, *head pal while burning
+	.ref	pal_hold
 	.ref	pal_find,PALRAM
 
 * A0=colour map # (OPAL) -> A0=*palette loaded there, or 0
@@ -4839,6 +4840,15 @@ gmsjf3	PULL	a2,a3,a4
 	PULL	a2
 	move	*a8(OPAL),a0
 	move	a0,*a13(plyr_keeppal)
+	PUSH	a2
+	move	*a13(plyr_num),a2	;hold both colour maps so they can't be reused while burning
+	sll	6,a2
+	addi	pal_hold,a2
+	move	a0,*a2
+	move	*a13(plyr_headobj_p),a1,L
+	move	*a1(OPAL),a14
+	move	a14,*a2(16)
+	PULL	a2
 	movi	FIREFALP,a0
 	calla	pal_getf
 	move	a0,*a8(OPAL)
@@ -4878,6 +4888,11 @@ blkxe	move	*a13(plyr_headobj_p),a1,L
 	PULL	a2
 	clr	a0
 	move	a0,*a13(plyr_keeppal)
+	move	*a13(plyr_num),a1	;release the held colour maps
+	sll	6,a1
+	addi	pal_hold,a1
+	move	a0,*a1
+	move	a0,*a1(16)
 blkxx
 	rets
 

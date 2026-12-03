@@ -248,9 +248,12 @@ phufl2	move	a1,*a0+
 * Cleanup unused palettes
 * Trashes A1,A14,B0-B1
 
+	.def	pal_hold
+	.bss	pal_hold,16*16		;per plyr: burn body,head / flash body,head colour maps that must not be freed
+
  SUBR	pal_clean
 
-	PUSH	a0,a2,a3,a4
+	PUSH	a0,a1,a2,a3,a4
 	movi	PALRAM+PALRSIZ,a2	;Skip 1st pal
 
 	movi	NUMPAL-1,a3		;Chk all pals
@@ -275,6 +278,12 @@ cp50	move	*a0(OPAL),a14
 	jrnz	cp50
 
 cp60
+	movi	pal_hold,a0		;held by a player (burn / flash)? keep it
+	movk	16,a14
+cpfk	move	*a0+,a1
+	cmp	a1,a4
+	jreq	cp80
+	dsj	a14,cpfk
 ;	move	*a2,a0,L
 ;	cmpi	WARPP,a0
 ;	jrne	cp70			;Not warp pal?
@@ -299,7 +308,7 @@ cp80	addi	00101H,a4		;Next pal
 cp90	addk	PALRSIZ,a2
 	dsj	a3,stxmlp
 
-	PULL	a0,a2,a3,a4
+	PULL	a0,a1,a2,a3,a4
 	rets
 
 

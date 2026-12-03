@@ -5364,6 +5364,7 @@ sloutmdnk
 	move	*a8(OPLINK),a0,L
 	move	*a0(plyr_headobj_p),a9,L
 	move	*a9(OPAL),a11
+	callr	flsh_hold
 
 	movk	3,a10
 slouagain
@@ -5409,11 +5410,37 @@ slouno_arw2
 
 	dsj	a10,slouagain
 
+	callr	flsh_free
 	clr	a14
 	move	*a13(PDATA+32),a0,L	;Player proc ptr
 	move	a14,*a0(plyr_inflsh)
 
 	DIE
+
+* Keep this player's own body / head colour maps from being freed while he flashes
+flsh_hold
+	PUSH	a0,a1
+	.ref	pal_hold
+	move	*a13(PDATA+32),a0,L	;Player proc ptr
+	move	*a0(plyr_num),a1
+	sll	6,a1
+	addi	pal_hold+32,a1
+	move	*a13(PDATA),a0
+	move	a0,*a1
+	move	a11,*a1(16)
+	PULL	a0,a1
+	rets
+flsh_free
+	PUSH	a0,a1
+	move	*a13(PDATA+32),a0,L
+	move	*a0(plyr_num),a1
+	sll	6,a1
+	addi	pal_hold+32,a1
+	clr	a0
+	move	a0,*a1
+	move	a0,*a1(16)
+	PULL	a0,a1
+	rets
 
  SUBRP	flash_me_red
 
@@ -5435,6 +5462,7 @@ slouno_arw2
 	move	*a8(OPLINK),a0,L
 	move	*a0(plyr_headobj_p),a9,L
 	move	*a9(OPAL),a11
+	callr	flsh_hold
 
 	movk	2,a10
 slouagain1
@@ -5453,6 +5481,7 @@ slouagain1
 
 	dsj	a10,slouagain1
 
+	callr	flsh_free
 	clr	a14
 	move	*a13(PDATA+32),a0,L	;Player proc ptr
 	move	a14,*a0(plyr_inflsh)
