@@ -479,6 +479,8 @@
 	.global	LUK_MUG
 	.globl	XAHN_MUGP
 	.global	XAHN_MUG
+	.globl	XEWG_MUGP
+	.global	XEWG_MUG
 	.globl	XGHL_MUGP
 	.global	XGHL_MUG
 	.globl	XDUM_MUGP

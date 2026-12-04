@@ -5255,7 +5255,7 @@ aqnmstr_pct
 	.ref	MAG_MUG
 	.ref	XDWE_MUG,XHOL_MUG
 	.ref	XADA_MUG
-	.ref	XAHN_MUG
+	.ref	XAHN_MUG,XEWG_MUG
 	.ref	XALD_MUG
 	.ref	XALL_MUG
 	.ref	XANT_MUG
@@ -5756,7 +5756,7 @@ sxldtm_plyr_headname
 	.long	KIT_COL,74		;Kittles
 	.long	MAR_COL,75		;Marbury
 							;NYK
-	.long	EWG_NEY,NWYNEWI
+	.long	XEWG_MUG,NWYNEWI	;Ewing
 	.long	XBRU_MUG,76		;Jalen Brunson
 	.long	XAHN_MUG,77		;Houston
 	.long	XFRA_MUG,78		;Walt Frazier
@@ -5823,7 +5823,7 @@ sxldtm_plyr_headname
 	.long	MAG_MUG,58		;Magic Johnson
 	.long	BRD_MUG,16		;Larry Bird
 	.long	BARK_MUG,86		;Charles Barkley
-	.long	EWG_NEY,NWYNEWI
+	.long	XEWG_MUG,NWYNEWI	;Ewing
 							;NOP
 	.long	XADA_MUG,113		;Anthony Davis
 	.long	XDWE_MUG,116		;David West

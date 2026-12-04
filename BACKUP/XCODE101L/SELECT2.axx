@@ -6324,7 +6324,7 @@ our_heads
 	.long	SMI_IND
 	.long	MOU_MIA
 	.long	ROB_MLW
-	.long	EWG_NEY
+	.long	XEWG_MUG
 	.long	STA_NEY
 	.long	HAR_ORL
 	.long	GRT_ORL

@@ -2641,9 +2641,7 @@ cnmyd5l_t	.word	2-1
 	.def	Dumars_h
 	.def	Rodman_h
 	.def	Webber_h
-	.def	Horry_h
 	.def	Smits_h
-	.def	Campbell_h
 ;[pruned] .def	Baker_h
 	.def	Rider_h
 	.def	Morris_h
@@ -2689,12 +2687,8 @@ Rodman_h
 	HDMAC	RODMAN1
 Webber_h
 	HDMAC	WEBBER1
-Horry_h
-	HDMAC	HORRY1
 Smits_h
 	HDMAC	SMITS1
-Campbell_h
-	HDMAC	CAMP1
 Baker_h
 	HDMAC	BAKER1
 Rider_h
