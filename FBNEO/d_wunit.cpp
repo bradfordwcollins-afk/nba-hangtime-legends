@@ -1511,8 +1511,8 @@ There are known "M" versions (EX: MAX HANGTIME - VER M1.0 11/08/96 ), but it's n
 */
 
 static struct BurnRomInfo nbamhtRomDesc[] = {
-	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x0b92596f, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010
-	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0x116e4229, 1 | BRF_PRG | BRF_ESS }, //  1
+	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x8f185d93, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010
+	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0xdd62fc8d, 1 | BRF_PRG | BRF_ESS }, //  1
 
 	{ "l1.0_nba_hangtime_u_2_music_spch.u2",		0x100000, 0x3f0b0d0a, 2 | BRF_PRG | BRF_ESS }, //  2 DCS sound banks
 	{ "l1.0_nba_hangtime_u_3_music_spch.u3",		0x100000, 0xec1db988, 2 | BRF_PRG | BRF_ESS }, //  3
@@ -1724,8 +1724,8 @@ struct BurnDriver BurnDrvNbamhtp = {
 // https://github.com/Asure/nba-hangtime-rebuild
 
 static struct BurnRomInfo nbamhtxRomDesc[] = {
-	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x0b92596f, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010 CPU
-	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0x116e4229, 1 | BRF_PRG | BRF_ESS }, //  1
+	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x8f185d93, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010 CPU
+	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0xdd62fc8d, 1 | BRF_PRG | BRF_ESS }, //  1
 
 	{ "l1.0_nba_hangtime_u_2_music_spch.u2",		0x100000, 0x3f0b0d0a, 2 | BRF_PRG | BRF_ESS }, //  2 DCS Sound Banks
 	{ "l1.0_nba_hangtime_u_3_music_spch.u3",		0x100000, 0xec1db988, 2 | BRF_PRG | BRF_ESS }, //  3
@@ -1752,10 +1752,10 @@ static struct BurnRomInfo nbamhtxRomDesc[] = {
 	{ "l1.0_nba_hangtime_u_119_image_rom.u119",		0x100000, 0xb4f604ea, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 2) }, // 20
 	{ "l1.0_nba_hangtime_u_118_image_rom.u118",		0x100000, 0xa257b973, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 3) }, // 21
 
-	{ "l1.0_nba_hangtime_u_117_image_rom.u117",		0x100000, 0x3963abde, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 22 GFX Bank 4 (Fixed from 0x0c)
-	{ "l1.0_nba_hangtime_u_116_image_rom.u116",		0x100000, 0x665ecb3e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 23
-	{ "l1.0_nba_hangtime_u_115_image_rom.u115",		0x100000, 0xf523fce0, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 24
-	{ "l1.0_nba_hangtime_u_114_image_rom.u114",		0x100000, 0x9275e7de, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 25
+	{ "l1.0_nba_hangtime_u_117_image_rom.u117",		0x100000, 0x854b31f3, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 22 GFX Bank 4 (Fixed from 0x0c)
+	{ "l1.0_nba_hangtime_u_116_image_rom.u116",		0x100000, 0xea9d8baf, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 23
+	{ "l1.0_nba_hangtime_u_115_image_rom.u115",		0x100000, 0xc8bdf23a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 24
+	{ "l1.0_nba_hangtime_u_114_image_rom.u114",		0x100000, 0x1d7bc8fe, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 25
 	
 	{ "l1.0_nba_hangtime_u_113_image_rom.u113",		0x100000, 0xd712a779, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 0) }, // 26 GFX Bank 5
 	{ "l1.0_nba_hangtime_u_112_image_rom.u112",		0x100000, 0x644e1bca, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 1) }, // 27
@@ -1782,8 +1782,8 @@ struct BurnDriver BurnDrvNbamhtx = {
 // Asure rebuild + Giannis Antetokounmpo replacing Vin Baker (personal build)
 
 static struct BurnRomInfo nbamhtgRomDesc[] = {
-	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x0b92596f, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010 CPU
-	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0x116e4229, 1 | BRF_PRG | BRF_ESS }, //  1
+	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0x8f185d93, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010 CPU
+	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0xdd62fc8d, 1 | BRF_PRG | BRF_ESS }, //  1
 
 	{ "l1.0_nba_hangtime_u_2_music_spch.u2",		0x100000, 0x3f0b0d0a, 2 | BRF_PRG | BRF_ESS }, //  2 DCS Sound Banks
 	{ "l1.0_nba_hangtime_u_3_music_spch.u3",		0x100000, 0xec1db988, 2 | BRF_PRG | BRF_ESS }, //  3
@@ -1800,20 +1800,20 @@ static struct BurnRomInfo nbamhtgRomDesc[] = {
 	{ "l1.0_nba_hangtime_u_127_image_rom.u127",		0x100000, 0x4ea64d5a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 2) }, // 12
 	{ "l1.0_nba_hangtime_u_126_image_rom.u126",		0x100000, 0x0c5c19b7, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 3) }, // 13
 
-	{ "mhtg_u_125_image_rom.u125",		0x100000, 0x2168b5d0, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 0) }, // 14 GFX Bank 2
-	{ "mhtg_u_124_image_rom.u124",		0x100000, 0x73d8cb14, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 1) }, // 15
-	{ "mhtg_u_123_image_rom.u123",		0x100000, 0xfd04dc1f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 2) }, // 16
-	{ "mhtg_u_122_image_rom.u122",		0x100000, 0x9ea22b0e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 3) }, // 17
+	{ "l1.0_nba_hangtime_u_125_image_rom.u125",		0x100000, 0x46c43d67, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 0) }, // 14 GFX Bank 2
+	{ "l1.0_nba_hangtime_u_124_image_rom.u124",		0x100000, 0xed495156, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 1) }, // 15
+	{ "l1.0_nba_hangtime_u_123_image_rom.u123",		0x100000, 0xb48aa5da, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 2) }, // 16
+	{ "l1.0_nba_hangtime_u_122_image_rom.u122",		0x100000, 0xb18cd181, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 3) }, // 17
 
 	{ "l1.0_nba_hangtime_u_121_image_rom.u121",		0x100000, 0x5acb267a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 0) }, // 18 GFX Bank 3
 	{ "l1.0_nba_hangtime_u_120_image_rom.u120",		0x100000, 0x28e05f86, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 1) }, // 19
 	{ "l1.0_nba_hangtime_u_119_image_rom.u119",		0x100000, 0xb4f604ea, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 2) }, // 20
 	{ "l1.0_nba_hangtime_u_118_image_rom.u118",		0x100000, 0xa257b973, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 3) }, // 21
 
-	{ "l1.0_nba_hangtime_u_117_image_rom.u117",		0x100000, 0x3963abde, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 22 GFX Bank 4 (Fixed from 0x0c)
-	{ "l1.0_nba_hangtime_u_116_image_rom.u116",		0x100000, 0x665ecb3e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 23
-	{ "l1.0_nba_hangtime_u_115_image_rom.u115",		0x100000, 0xf523fce0, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 24
-	{ "l1.0_nba_hangtime_u_114_image_rom.u114",		0x100000, 0x9275e7de, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 25
+	{ "l1.0_nba_hangtime_u_117_image_rom.u117",		0x100000, 0x854b31f3, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 22 GFX Bank 4 (Fixed from 0x0c)
+	{ "l1.0_nba_hangtime_u_116_image_rom.u116",		0x100000, 0xea9d8baf, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 23
+	{ "l1.0_nba_hangtime_u_115_image_rom.u115",		0x100000, 0xc8bdf23a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 24
+	{ "l1.0_nba_hangtime_u_114_image_rom.u114",		0x100000, 0x1d7bc8fe, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 25
 	
 	{ "l1.0_nba_hangtime_u_113_image_rom.u113",		0x100000, 0xd712a779, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 0) }, // 26 GFX Bank 5
 	{ "l1.0_nba_hangtime_u_112_image_rom.u112",		0x100000, 0x644e1bca, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 1) }, // 27
