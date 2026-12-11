@@ -1585,7 +1585,7 @@ XCAR01:
 	.word   05000H
 	.long   XCAR_P
 XCAR02:
-	.word   25,35,11,29
+	.word   25,35,12,29
 	.long   094926a0H
 	.word   05000H
 	.long   XCAR_P
@@ -6400,7 +6400,7 @@ XDUN01:
 	.word   05000H
 	.long   XDUN_P
 XDUN02:
-	.word   25,34,11,28
+	.word   25,34,12,28
 	.long   0994e5c9H
 	.word   05000H
 	.long   XDUN_P
@@ -6560,7 +6560,7 @@ XMAN01:
 	.word   05000H
 	.long   XMAN_P
 XMAN02:
-	.word   26,36,11,30
+	.word   26,36,13,30
 	.long   09971f5bH
 	.word   05000H
 	.long   XMAN_P
