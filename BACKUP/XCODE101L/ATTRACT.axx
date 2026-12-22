@@ -5256,6 +5256,7 @@ aqnmstr_pct
 	.ref	XDWE_MUG,XHOL_MUG
 	.ref	XADA_MUG
 	.ref	XAHN_MUG,XEWG_MUG
+	.ref	XDJR_MUG,XDMG_MUG,XDBD_MUG,XDBK_MUG,XDEW_MUG
 	.ref	XALD_MUG
 	.ref	XALL_MUG
 	.ref	XANT_MUG
@@ -5819,11 +5820,11 @@ sxldtm_plyr_headname
 	.long	XBEA_MUG,115		;Bradley Beal
 	.long	MUR_WAS,WASNMUR		;Gheorghe Muresan
 							;USA DREAM TEAM
-	.long	JOR_MUG,23		;Michael Jordan
-	.long	MAG_MUG,58		;Magic Johnson
-	.long	BRD_MUG,16		;Larry Bird
-	.long	BARK_MUG,86		;Charles Barkley
-	.long	XEWG_MUG,NWYNEWI	;Ewing
+	.long	XDJR_MUG,23		;Michael Jordan
+	.long	XDMG_MUG,58		;Magic Johnson
+	.long	XDBD_MUG,16		;Larry Bird
+	.long	XDBK_MUG,86		;Charles Barkley
+	.long	XDEW_MUG,NWYNEWI	;Ewing
 							;NOP
 	.long	XADA_MUG,113		;Anthony Davis
 	.long	XDWE_MUG,116		;David West

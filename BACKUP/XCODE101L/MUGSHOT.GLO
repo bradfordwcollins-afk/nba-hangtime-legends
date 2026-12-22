@@ -481,6 +481,16 @@
 	.global	XMUL_MUG
 	.globl	XGRB_MUGP
 	.global	XGRB_MUG
+	.globl	XDJR_MUGP
+	.global	XDJR_MUG
+	.globl	XDMG_MUGP
+	.global	XDMG_MUG
+	.globl	XDBD_MUGP
+	.global	XDBD_MUG
+	.globl	XDBK_MUGP
+	.global	XDBK_MUG
+	.globl	XDEW_MUGP
+	.global	XDEW_MUG
 	.globl	XGHL_MUGP
 	.global	XGHL_MUG
 	.globl	XDUM_MUGP
