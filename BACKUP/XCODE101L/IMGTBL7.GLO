@@ -115,7 +115,6 @@
 	.globl	PRS_SANP
 	.globl	BOS_RADP
 	.globl	DEN_RAUP
-	.globl	MIA_RICP
 	.globl	LAC_RICP
 	.globl	MIL_RESP
 	.globl	REV_VANP

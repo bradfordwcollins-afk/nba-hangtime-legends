@@ -6315,7 +6315,7 @@ our_heads
 	.long	PIP_CHI
 	.long	ROD_CHI
 	.long	JON_CHA
-	.long	RCE_CHA
+	.long	XGRC_MUG
 	.long	KID_DAL
 	.long	MUT_DEN
 	.long	HIL_DET

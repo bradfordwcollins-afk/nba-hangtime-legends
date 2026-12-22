@@ -4426,16 +4426,16 @@ player_heads
 ;02 CHARLOTTE
 	.long	XBOG_MUG,CUR_CHA
 	.long	XBOG_MUG,JON_CHA
-	.long	XBOG_MUG,RCE_CHA
+	.long	XBOG_MUG,XGRC_MUG
 	.long	CUR_CHA,XBOG_MUG
 	.long	CUR_CHA,JON_CHA
-	.long	CUR_CHA,RCE_CHA
+	.long	CUR_CHA,XGRC_MUG
 	.long	JON_CHA,XBOG_MUG
 	.long	JON_CHA,CUR_CHA
-	.long	JON_CHA,RCE_CHA
-	.long	RCE_CHA,XBOG_MUG
-	.long	RCE_CHA,CUR_CHA
-	.long	RCE_CHA,JON_CHA
+	.long	JON_CHA,XGRC_MUG
+	.long	XGRC_MUG,XBOG_MUG
+	.long	XGRC_MUG,CUR_CHA
+	.long	XGRC_MUG,JON_CHA
 	.long	0,0
 	.long	0,0
 	.long	0,0

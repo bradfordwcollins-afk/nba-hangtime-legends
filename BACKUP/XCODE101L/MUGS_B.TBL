@@ -559,11 +559,6 @@ RAF_DEN:
 	.long   051a4d1cH
 	.word   0480H
 	.long   DEN_RAUP
-RCE_CHA:
-	.word   56,60,0,60
-	.long   051a9e8cH
-	.word   0480H
-	.long   MIA_RICP
 RCH_CLP:
 	.word   71,62,0,62
 	.long   051ae314H

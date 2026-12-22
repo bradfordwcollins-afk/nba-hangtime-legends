@@ -222,8 +222,6 @@
 	.global	RAD_BOS
 	.globl	DEN_RAUP
 	.global	RAF_DEN
-	.globl	MIA_RICP
-	.global	RCE_CHA
 	.globl	LAC_RICP
 	.global	RCH_CLP
 	.globl	MIL_RESP
@@ -491,6 +489,8 @@
 	.global	XDBK_MUG
 	.globl	XDEW_MUGP
 	.global	XDEW_MUG
+	.globl	XGRC_MUGP
+	.global	XGRC_MUG
 	.globl	XGHL_MUGP
 	.global	XGHL_MUG
 	.globl	XDUM_MUGP

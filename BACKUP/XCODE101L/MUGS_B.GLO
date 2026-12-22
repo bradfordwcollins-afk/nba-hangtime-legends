@@ -222,8 +222,6 @@
 	.global	RAD_BOS
 	.globl	DEN_RAUP
 	.global	RAF_DEN
-	.globl	MIA_RICP
-	.global	RCE_CHA
 	.globl	LAC_RICP
 	.global	RCH_CLP
 	.globl	MIL_RESP
