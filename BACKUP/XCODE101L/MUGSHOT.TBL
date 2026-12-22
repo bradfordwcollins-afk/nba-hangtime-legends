@@ -1199,646 +1199,646 @@ KAR_MUG:
 KDU_MUG:
 	.word   59,62,0,62
 	.long   099d05a4H
-	.word   05580H
+	.word   05480H
 	.long   KDU_MUGP
 LBJ_MUG:
 	.word   59,62,0,62
-	.long   099d3426H
+	.long   099d33aeH
 	.word   05580H
 	.long   LBJ_MUGP
 LUK_MUG:
 	.word   59,62,0,62
-	.long   099d6104H
+	.long   099d608cH
 	.word   05080H
 	.long   LUK_MUGP
 XAHN_MUG:
 	.word   70,63,0,63
-	.long   099d8f4aH
+	.long   099d8ed2H
 	.word   05580H
 	.long   XAHN_MUGP
 XEWG_MUG:
 	.word   59,62,0,62
-	.long   099dbcf8H
+	.long   099dbc80H
 	.word   080H
 	.long   XEWG_MUGP
 XGHL_MUG:
 	.word   59,62,0,62
-	.long   099e09d8H
+	.long   099e0960H
 	.word   05580H
 	.long   XGHL_MUGP
 XDUM_MUG:
 	.word   59,62,0,62
-	.long   099e367aH
+	.long   099e3602H
 	.word   05180H
 	.long   XDUM_MUGP
 XJMB_MUG:
 	.word   78,61,0,61
-	.long   099e63a8H
+	.long   099e6330H
 	.word   05580H
 	.long   XJMB_MUGP
 XHRD_MUG:
 	.word   59,62,0,62
-	.long   099e8e58H
+	.long   099e8de0H
 	.word   05680H
 	.long   XHRD_MUGP
 XJHW_MUG:
 	.word   58,63,0,63
-	.long   099ebb2cH
+	.long   099ebab4H
 	.word   05480H
 	.long   XJHW_MUGP
 XMTB_MUG:
 	.word   60,62,0,62
-	.long   099ee885H
+	.long   099ee80dH
 	.word   05180H
 	.long   XMTB_MUGP
 XCDX_MUG:
 	.word   70,63,0,63
-	.long   099f16fdH
+	.long   099f1685H
 	.word   05580H
 	.long   XCDX_MUGP
 XMRC_MUG:
 	.word   55,63,0,63
-	.long   099f4839H
+	.long   099f47c1H
 	.word   05580H
 	.long   XMRC_MUGP
 XMFN_MUG:
 	.word   63,63,0,63
-	.long   099f765aH
+	.long   099f75e2H
 	.word   05580H
 	.long   XMFN_MUGP
 XOLA_MUG:
 	.word   74,62,0,62
-	.long   099fa2ebH
+	.long   099fa273H
 	.word   05680H
 	.long   XOLA_MUGP
 XDRB_MUG:
 	.word   53,63,0,63
-	.long   099fd857H
+	.long   099fd7dfH
 	.word   05080H
 	.long   XDRB_MUGP
 GIAN_MUG:
 	.word   58,62,0,62
-	.long   09a00385H
+	.long   09a0030dH
 	.word   06080H
 	.long   GIAN_MUGP
 XMCH_MUG:
 	.word   59,62,0,62
-	.long   09a03b39H
+	.long   09a03ac1H
 	.word   06180H
 	.long   XMCH_MUGP
 XPIE_MUG:
 	.word   59,62,0,62
-	.long   09a06fd5H
+	.long   09a06f5dH
 	.word   06580H
 	.long   XPIE_MUGP
 XTAT_MUG:
 	.word   59,62,0,62
-	.long   09a0a11dH
+	.long   09a0a0a5H
 	.word   06480H
 	.long   XTAT_MUGP
 XPAR_MUG:
 	.word   59,62,0,62
-	.long   09a0d5e3H
+	.long   09a0d56bH
 	.word   06080H
 	.long   XPAR_MUGP
 XBRU_MUG:
 	.word   59,62,0,62
-	.long   09a10f53H
+	.long   09a10edbH
 	.word   06480H
 	.long   XBRU_MUGP
 XFRA_MUG:
 	.word   59,62,0,62
-	.long   09a145f3H
+	.long   09a1457bH
 	.word   06180H
 	.long   XFRA_MUGP
 XIVE_MUG:
 	.word   59,62,0,62
-	.long   09a17f1bH
+	.long   09a17ea3H
 	.word   06580H
 	.long   XIVE_MUGP
 XEMB_MUG:
 	.word   59,62,0,62
-	.long   09a1b3dbH
+	.long   09a1b363H
 	.word   06080H
 	.long   XEMB_MUGP
 XMMA_MUG:
 	.word   59,62,0,62
-	.long   09a1f225H
+	.long   09a1f1adH
 	.word   06080H
 	.long   XMMA_MUGP
 XERV_MUG:
 	.word   59,62,0,62
-	.long   09a22cc1H
+	.long   09a22c49H
 	.word   06080H
 	.long   XERV_MUGP
 XCAR_MUG:
 	.word   59,62,0,62
-	.long   09a26fdfH
+	.long   09a26f67H
 	.word   06280H
 	.long   XCAR_MUGP
 XKAW_MUG:
 	.word   59,62,0,62
-	.long   09a2a49fH
+	.long   09a2a427H
 	.word   06080H
 	.long   XKAW_MUGP
 XBOS_MUG:
 	.word   59,62,0,62
-	.long   09a2dc83H
+	.long   09a2dc0bH
 	.word   06680H
 	.long   XBOS_MUGP
 XDER_MUG:
 	.word   59,62,0,62
-	.long   09a30fc3H
+	.long   09a30f4bH
 	.word   06180H
 	.long   XDER_MUGP
 XDRO_MUG:
 	.word   59,62,0,62
-	.long   09a34579H
+	.long   09a34501H
 	.word   06180H
 	.long   XDRO_MUGP
 XKYR_MUG:
 	.word   59,62,0,62
-	.long   09a377e1H
+	.long   09a37769H
 	.word   06580H
 	.long   XKYR_MUGP
 XMIT_MUG:
 	.word   59,62,0,62
-	.long   09a3ab8dH
+	.long   09a3ab15H
 	.word   06080H
 	.long   XMIT_MUGP
 XDAU_MUG:
 	.word   59,62,0,62
-	.long   09a3e41fH
+	.long   09a3e3a7H
 	.word   06180H
 	.long   XDAU_MUGP
 XISI_MUG:
 	.word   59,62,0,62
-	.long   09a4198dH
+	.long   09a41915H
 	.word   06580H
 	.long   XISI_MUGP
 XLAI_MUG:
 	.word   59,62,0,62
-	.long   09a44cc1H
+	.long   09a44c49H
 	.word   06080H
 	.long   XLAI_MUGP
 XBWA_MUG:
 	.word   59,62,0,62
-	.long   09a485b9H
+	.long   09a48541H
 	.word   06480H
 	.long   XBWA_MUGP
 XRMI_MUG:
 	.word   59,62,0,62
-	.long   09a4c13fH
+	.long   09a4c0c7H
 	.word   06680H
 	.long   XRMI_MUGP
 XHAL_MUG:
 	.word   59,62,0,62
-	.long   09a4f11fH
+	.long   09a4f0a7H
 	.word   06580H
 	.long   XHAL_MUGP
 XJRS_MUG:
 	.word   59,62,0,62
-	.long   09a52453H
+	.long   09a523dbH
 	.word   06580H
 	.long   XJRS_MUGP
 XART_MUG:
 	.word   59,62,0,62
-	.long   09a55673H
+	.long   09a555fbH
 	.word   06680H
 	.long   XART_MUGP
 XMID_MUG:
 	.word   59,62,0,62
-	.long   09a5899bH
+	.long   09a58923H
 	.word   06480H
 	.long   XMID_MUGP
 XALL_MUG:
 	.word   59,62,0,62
-	.long   09a5bebbH
+	.long   09a5be43H
 	.word   06180H
 	.long   XALL_MUGP
 XROB_MUG:
 	.word   59,62,0,62
-	.long   09a5f63fH
+	.long   09a5f5c7H
 	.word   06080H
 	.long   XROB_MUGP
 XTAE_MUG:
 	.word   59,62,0,62
-	.long   09a632b5H
+	.long   09a6323dH
 	.word   06580H
 	.long   XTAE_MUGP
 XWIL_MUG:
 	.word   59,62,0,62
-	.long   09a66739H
+	.long   09a666c1H
 	.word   06080H
 	.long   XWIL_MUGP
 XKOR_MUG:
 	.word   59,62,0,62
-	.long   09a6a487H
+	.long   09a6a40fH
 	.word   06180H
 	.long   XKOR_MUGP
 XBOG_MUG:
 	.word   59,62,0,62
-	.long   09a6dba5H
+	.long   09a6db2dH
 	.word   06080H
 	.long   XBOG_MUGP
 XWAD_MUG:
 	.word   59,62,0,62
-	.long   09a712f3H
+	.long   09a7127bH
 	.word   06180H
 	.long   XWAD_MUGP
 XBUT_MUG:
 	.word   59,62,0,62
-	.long   09a74b73H
+	.long   09a74afbH
 	.word   06180H
 	.long   XBUT_MUGP
 XBAM_MUG:
 	.word   59,62,0,62
-	.long   09a78681H
+	.long   09a78609H
 	.word   06580H
 	.long   XBAM_MUGP
 XSHQ_MUG:
 	.word   59,62,0,62
-	.long   09a7b8d1H
+	.long   09a7b859H
 	.word   06580H
 	.long   XSHQ_MUGP
 XDWI_MUG:
 	.word   59,62,0,62
-	.long   09a7ee75H
+	.long   09a7edfdH
 	.word   06080H
 	.long   XDWI_MUGP
 XADA_MUG:
 	.word   59,62,0,62
-	.long   09a82467H
+	.long   09a823efH
 	.word   06080H
 	.long   XADA_MUGP
 XBEA_MUG:
 	.word   59,62,0,62
-	.long   09a85939H
+	.long   09a858c1H
 	.word   06480H
 	.long   XBEA_MUGP
 XJOK_MUG:
 	.word   59,62,0,62
-	.long   09a88fa3H
+	.long   09a88f2bH
 	.word   06580H
 	.long   XJOK_MUGP
 XJMU_MUG:
 	.word   59,62,0,62
-	.long   09a8c31fH
+	.long   09a8c2a7H
 	.word   06080H
 	.long   XJMU_MUGP
 XMEL_MUG:
 	.word   59,62,0,62
-	.long   09a8fb7bH
+	.long   09a8fb03H
 	.word   06580H
 	.long   XMEL_MUGP
 XBIL_MUG:
 	.word   59,62,0,62
-	.long   09a92f93H
+	.long   09a92f1bH
 	.word   06580H
 	.long   XBIL_MUGP
 XGAR_MUG:
 	.word   59,62,0,62
-	.long   09a95fbbH
+	.long   09a95f43H
 	.word   06580H
 	.long   XGAR_MUGP
 XANT_MUG:
 	.word   59,62,0,62
-	.long   09a9956bH
+	.long   09a994f3H
 	.word   06080H
 	.long   XANT_MUGP
 XLAM_MUG:
 	.word   59,62,0,62
-	.long   09a9ce87H
+	.long   09a9ce0fH
 	.word   06180H
 	.long   XLAM_MUGP
 XSPR_MUG:
 	.word   59,62,0,62
-	.long   09aa0185H
+	.long   09aa010dH
 	.word   06080H
 	.long   XSPR_MUGP
 XWES_MUG:
 	.word   59,62,0,62
-	.long   09aa351fH
+	.long   09aa34a7H
 	.word   06180H
 	.long   XWES_MUGP
 XSGA_MUG:
 	.word   59,62,0,62
-	.long   09aa6affH
+	.long   09aa6a87H
 	.word   06180H
 	.long   XSGA_MUGP
 XLIL_MUG:
 	.word   59,62,0,62
-	.long   09aa9ef3H
+	.long   09aa9e7bH
 	.word   06480H
 	.long   XLIL_MUGP
 XALD_MUG:
 	.word   59,62,0,62
-	.long   09aad23fH
+	.long   09aad1c7H
 	.word   06580H
 	.long   XALD_MUGP
 XMAR_MUG:
 	.word   59,62,0,62
-	.long   09ab05afH
+	.long   09ab0537H
 	.word   06180H
 	.long   XMAR_MUGP
 XSTE_MUG:
 	.word   59,62,0,62
-	.long   09ab3cafH
+	.long   09ab3c37H
 	.word   06080H
 	.long   XSTE_MUGP
 XKLA_MUG:
 	.word   59,62,0,62
-	.long   09ab736dH
+	.long   09ab72f5H
 	.word   06280H
 	.long   XKLA_MUGP
 XWLT_MUG:
 	.word   59,62,0,62
-	.long   09aba79dH
+	.long   09aba725H
 	.word   06580H
 	.long   XWLT_MUGP
 XCCP_MUG:
 	.word   59,62,0,62
-	.long   09abe029H
+	.long   09abdfb1H
 	.word   06580H
 	.long   XCCP_MUGP
 XGRI_MUG:
 	.word   59,62,0,62
-	.long   09ac102dH
+	.long   09ac0fb5H
 	.word   06480H
 	.long   XGRI_MUGP
 XPGE_MUG:
 	.word   59,62,0,62
-	.long   09ac4523H
+	.long   09ac44abH
 	.word   06480H
 	.long   XPGE_MUGP
 XDJO_MUG:
 	.word   59,62,0,62
-	.long   09ac7851H
+	.long   09ac77d9H
 	.word   06580H
 	.long   XDJO_MUGP
 XGAS_MUG:
 	.word   59,62,0,62
-	.long   09aca8c1H
+	.long   09aca849H
 	.word   06580H
 	.long   XGAS_MUGP
 XWOR_MUG:
 	.word   59,62,0,62
-	.long   09acdc91H
+	.long   09acdc19H
 	.word   06080H
 	.long   XWOR_MUGP
 XBOO_MUG:
 	.word   59,62,0,62
-	.long   09ad1739H
+	.long   09ad16c1H
 	.word   06180H
 	.long   XBOO_MUGP
 XNAS_MUG:
 	.word   59,62,0,62
-	.long   09ad4b39H
+	.long   09ad4ac1H
 	.word   06180H
 	.long   XNAS_MUGP
 XMAJ_MUG:
 	.word   59,62,0,62
-	.long   09ad8197H
+	.long   09ad811fH
 	.word   06180H
 	.long   XMAJ_MUGP
 XWEB_MUG:
 	.word   59,62,0,62
-	.long   09adbcffH
+	.long   09adbc87H
 	.word   06180H
 	.long   XWEB_MUGP
 XDVC_MUG:
 	.word   59,62,0,62
-	.long   09adf1b9H
+	.long   09adf141H
 	.word   06080H
 	.long   XDVC_MUGP
 XCOU_MUG:
 	.word   59,62,0,62
-	.long   09ae29b5H
+	.long   09ae293dH
 	.word   06580H
 	.long   XCOU_MUGP
 XDIR_MUG:
 	.word   59,62,0,62
-	.long   09ae5c05H
+	.long   09ae5b8dH
 	.word   06080H
 	.long   XDIR_MUGP
 XHAR_MUG:
 	.word   59,62,0,62
-	.long   09ae93f5H
+	.long   09ae937dH
 	.word   06180H
 	.long   XHAR_MUGP
 XYAO_MUG:
 	.word   59,62,0,62
-	.long   09aec8bbH
+	.long   09aec843H
 	.word   06580H
 	.long   XYAO_MUGP
 XTMA_MUG:
 	.word   59,62,0,62
-	.long   09aefd6fH
+	.long   09aefcf7H
 	.word   06580H
 	.long   XTMA_MUGP
 XMOR_MUG:
 	.word   59,62,0,62
-	.long   09af3247H
+	.long   09af31cfH
 	.word   06080H
 	.long   XMOR_MUGP
 XHOL_MUG:
 	.word   59,62,0,62
-	.long   09af6dfdH
+	.long   09af6d85H
 	.word   06080H
 	.long   XHOL_MUGP
 XDWE_MUG:
 	.word   59,62,0,62
-	.long   09afa9e3H
+	.long   09afa96bH
 	.word   06180H
 	.long   XDWE_MUGP
 XMGA_MUG:
 	.word   59,62,0,62
-	.long   09afdf57H
+	.long   09afdedfH
 	.word   06580H
 	.long   XMGA_MUGP
 XBAN_MUG:
 	.word   59,62,0,62
-	.long   09b01243H
-	.word   06580H
+	.long   09b011cbH
+	.word   06180H
 	.long   XBAN_MUGP
 XZRA_MUG:
 	.word   59,62,0,62
-	.long   09b04a0fH
+	.long   09b046d9H
 	.word   06680H
 	.long   XZRA_MUGP
 XDUN_MUG:
 	.word   59,62,0,62
-	.long   09b08253H
+	.long   09b07f1dH
 	.word   06580H
 	.long   XDUN_MUGP
 XPRK_MUG:
 	.word   59,62,0,62
-	.long   09b0b39bH
+	.long   09b0b065H
 	.word   06480H
 	.long   XPRK_MUGP
 XMAN_MUG:
 	.word   59,62,0,62
-	.long   09b0e801H
+	.long   09b0e4cbH
 	.word   06680H
 	.long   XMAN_MUGP
 XWEM_MUG:
 	.word   59,62,0,62
-	.long   09b11aa5H
+	.long   09b1176fH
 	.word   06180H
 	.long   XWEM_MUGP
 T_NUGS_L:
 	.word   72,72,36,36
-	.long   09b14dc7H
+	.long   09b14a91H
 	.word   06580H
 	.long   LGP_DEN
 T_BUCKS_L:
 	.word   59,72,29,36
-	.long   09b1b11bH
+	.long   09b1ade5H
 	.word   06080H
 	.long   LGP_MIL
 T_CAVS_L:
 	.word   71,72,35,36
-	.long   09b2040dH
+	.long   09b200d7H
 	.word   06580H
 	.long   LGP_CLE
 T_HAWKS_L:
 	.word   72,72,36,36
-	.long   09b26305H
+	.long   09b25fcfH
 	.word   06580H
 	.long   LGP_ATL
 T_MAVS_L:
 	.word   67,72,33,36
-	.long   09b2c6e9H
+	.long   09b2c3b3H
 	.word   06580H
 	.long   LGP_DAL
 T_BLAZ_L:
 	.word   65,72,32,36
-	.long   09b31df5H
+	.long   09b31abfH
 	.word   06580H
 	.long   LGP_POR
 T_SUNS_L:
 	.word   76,63,38,31
-	.long   09b372fdH
+	.long   09b36fc7H
 	.word   06a80H
 	.long   LGP_PHX
 T_MAGIC_L:
 	.word   76,56,38,28
-	.long   09b3b73dH
+	.long   09b3b407H
 	.word   06280H
 	.long   LGP_ORL
 T_CLIPS_L:
 	.word   72,72,36,36
-	.long   09b407a5H
+	.long   09b4046fH
 	.word   06580H
 	.long   LGP_LAC
 T_KINGS_L:
 	.word   63,72,31,36
-	.long   09b46b95H
+	.long   09b4685fH
 	.word   06680H
 	.long   LGP_SAC
 T_76RS_L:
 	.word   72,72,36,36
-	.long   09b4ce59H
+	.long   09b4cb23H
 	.word   06580H
 	.long   LGP_PHI
 T_GRIZZ_L:
 	.word   76,65,38,32
-	.long   09b53189H
+	.long   09b52e53H
 	.word   06580H
 	.long   LGP_VAN
 T_SPURS_L:
 	.word   76,41,38,20
-	.long   09b585c9H
+	.long   09b58293H
 	.word   06980H
 	.long   LGP_SAS
 T_TWOLV_L:
 	.word   72,72,36,36
-	.long   09b5bef1H
+	.long   09b5bbbbH
 	.word   06580H
 	.long   LGP_MIN
 T_WARS_L:
 	.word   72,72,36,36
-	.long   09b62239H
+	.long   09b61f03H
 	.word   06580H
 	.long   LGP_GSW
 T_PISS_L:
 	.word   72,72,36,36
-	.long   09b68539H
+	.long   09b68203H
 	.word   06580H
 	.long   LGP_DET
 T_NETS_L:
 	.word   71,72,35,36
-	.long   09b6e8f9H
+	.long   09b6e5c3H
 	.word   06580H
 	.long   LGP_NJN
 T_HORS_L:
 	.word   76,72,38,36
-	.long   09b7464dH
+	.long   09b74317H
 	.word   06a80H
 	.long   LGP_CHA
 T_SONICS_L:
 	.word   68,72,34,36
-	.long   09b798cdH
+	.long   09b79597H
 	.word   06580H
 	.long   LGP_SEA
 T_RAPT_L:
 	.word   72,72,36,36
-	.long   09b7f441H
+	.long   09b7f10bH
 	.word   06580H
 	.long   LGP_TOR
 T_KNIKS_L:
 	.word   76,62,38,31
-	.long   09b85801H
+	.long   09b854cbH
 	.word   06580H
 	.long   LGP_NYK
 T_HEAT_L:
 	.word   69,72,34,36
-	.long   09b89d35H
+	.long   09b899ffH
 	.word   06680H
 	.long   LGP_MIA
 T_LAKS_L:
 	.word   76,47,38,23
-	.long   09b8e15dH
+	.long   09b8de27H
 	.word   06580H
 	.long   LGP_LAL
 T_BULLS_L:
 	.word   76,68,38,34
-	.long   09b91aa9H
+	.long   09b91773H
 	.word   06580H
 	.long   LGP_CHI
 T_CELTS_L:
 	.word   65,72,32,36
-	.long   09b96ba1H
+	.long   09b9686bH
 	.word   06580H
 	.long   LGP_BOS
 T_PACER_L:
 	.word   72,72,36,36
-	.long   09b9c655H
+	.long   09b9c31fH
 	.word   06580H
 	.long   LGP_IND
 T_JAZZ_L:
 	.word   78,34,39,17
-	.long   09ba2985H
+	.long   09ba264fH
 	.word   06180H
 	.long   LGP_UTA
 T_ROCKS_L:
 	.word   76,57,38,28
-	.long   09ba5c0fH
+	.long   09ba58d9H
 	.word   06580H
 	.long   LGP_HOU
 T_BULTS_L:
 	.word   72,72,36,36
-	.long   09baa5d7H
+	.long   09baa2a1H
 	.word   06580H
 	.long   LGP_WAS
 T_DREAM_L:
 	.word   72,72,36,36
-	.long   09bb07ffH
+	.long   09bb04c9H
 	.word   06380H
 	.long   LGP_DRM
 T_PELS_L:
 	.word   72,72,36,36
-	.long   09bb61f3H
+	.long   09bb5ebdH
 	.word   06780H
 	.long   LGP_NOP
 	.TEXT
