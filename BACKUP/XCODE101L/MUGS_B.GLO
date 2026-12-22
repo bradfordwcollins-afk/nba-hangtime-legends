@@ -188,8 +188,6 @@
 	.global	MON_BOS
 	.globl	MOR_UTAP
 	.global	MOR_UTA
-	.globl	CHA_MOUP
-	.global	MOU_MIA
 	.globl	LAC_MURP
 	.global	MUR_CLP
 	.globl	MUR_TORP

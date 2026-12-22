@@ -6322,7 +6322,7 @@ our_heads
 	.long	OLA_HOU
 	.long	MIL_IND
 	.long	SMI_IND
-	.long	MOU_MIA
+	.long	XAMO_MUG
 	.long	XGRB_MUG
 	.long	XEWG_MUG
 	.long	STA_NEY

@@ -98,7 +98,6 @@
 	.globl	DET_MILP
 	.globl	BOS_MONP
 	.globl	MOR_UTAP
-	.globl	CHA_MOUP
 	.globl	LAC_MURP
 	.globl	MUR_TORP
 	.globl	MUR_VANP

@@ -188,8 +188,6 @@
 	.global	MON_BOS
 	.globl	MOR_UTAP
 	.global	MOR_UTA
-	.globl	CHA_MOUP
-	.global	MOU_MIA
 	.globl	LAC_MURP
 	.global	MUR_CLP
 	.globl	MUR_TORP
@@ -491,6 +489,8 @@
 	.global	XLJO_MUG
 	.globl	XBLY_MUGP
 	.global	XBLY_MUG
+	.globl	XAMO_MUGP
+	.global	XAMO_MUG
 	.globl	XGHL_MUGP
 	.global	XGHL_MUG
 	.globl	XDUM_MUGP

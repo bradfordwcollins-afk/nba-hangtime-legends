@@ -474,11 +474,6 @@ MOR_UTA:
 	.long   0515d214H
 	.word   0480H
 	.long   MOR_UTAP
-MOU_MIA:
-	.word   61,62,0,62
-	.long   051620dcH
-	.word   0480H
-	.long   CHA_MOUP
 MUR_CLP:
 	.word   71,60,0,60
 	.long   0516bf54H

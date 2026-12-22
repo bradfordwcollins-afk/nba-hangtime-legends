@@ -4709,27 +4709,27 @@ player_heads
 	.long	XWOR_MUG,KAR_MUG
 
 ;13 MIAMI
-	.long	XWAD_MUG,MOU_MIA
+	.long	XWAD_MUG,XAMO_MUG
 	.long	XWAD_MUG,XHRD_MUG
 
 	.long	XWAD_MUG,XBUT_MUG
 	.long	XWAD_MUG,XBAM_MUG
 
-	.long	MOU_MIA,XWAD_MUG
-	.long	MOU_MIA,XHRD_MUG
+	.long	XAMO_MUG,XWAD_MUG
+	.long	XAMO_MUG,XHRD_MUG
 
-	.long	MOU_MIA,XBUT_MUG
-	.long	MOU_MIA,XBAM_MUG
+	.long	XAMO_MUG,XBUT_MUG
+	.long	XAMO_MUG,XBAM_MUG
 	.long	XHRD_MUG,XWAD_MUG
-	.long	XHRD_MUG,MOU_MIA
+	.long	XHRD_MUG,XAMO_MUG
 	.long	XHRD_MUG,XBUT_MUG
 	.long	XHRD_MUG,XBAM_MUG
 	.long	XBUT_MUG,XWAD_MUG
-	.long	XBUT_MUG,MOU_MIA
+	.long	XBUT_MUG,XAMO_MUG
 	.long	XBUT_MUG,XHRD_MUG
 	.long	XBUT_MUG,XBAM_MUG
 	.long	XBAM_MUG,XWAD_MUG
-	.long	XBAM_MUG,MOU_MIA
+	.long	XBAM_MUG,XAMO_MUG
 	.long	XBAM_MUG,XHRD_MUG
 	.long	XBAM_MUG,XBUT_MUG
 
@@ -6002,7 +6002,7 @@ create_plr_mugshots_tbl
 	.long	FAT
 	.long	ANG
 	.long	VIK_MUG
-	.long	MOU_MIA
+	.long	XAMO_MUG
 	.long	FRA
 	.long	HAR_ORL
 	.long	GUIDO
