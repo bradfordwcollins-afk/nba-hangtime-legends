@@ -90,8 +90,6 @@
 	.global	BLY_ATL
 	.globl	CLE_BRAP
 	.global	BRA_CLE
-	.globl	BRA_NEJP
-	.global	BRA_NEJ
 	.globl	HOU_CASP
 	.global	CAS_HOU
 	.globl	LAK_CEBP
@@ -198,8 +196,6 @@
 	.global	MOR_UTA
 	.globl	CHA_MOUP
 	.global	MOU_MIA
-	.globl	GLD_MULP
-	.global	MUL_GLD
 	.globl	LAC_MURP
 	.global	MUR_CLP
 	.globl	MUR_TORP
@@ -234,8 +230,6 @@
 	.global	RES_MLW
 	.globl	REV_VANP
 	.global	REV_VAN
-	.globl	MIL_ROBP
-	.global	ROB_MLW
 	.globl	CHI_RODGP
 	.global	ROD_CHI
 	.globl	LAC_ROGP
@@ -481,6 +475,12 @@
 	.global	XAHN_MUG
 	.globl	XEWG_MUGP
 	.global	XEWG_MUG
+	.globl	XBRA_MUGP
+	.global	XBRA_MUG
+	.globl	XMUL_MUGP
+	.global	XMUL_MUG
+	.globl	XGRB_MUGP
+	.global	XGRB_MUG
 	.globl	XGHL_MUGP
 	.global	XGHL_MUG
 	.globl	XDUM_MUGP

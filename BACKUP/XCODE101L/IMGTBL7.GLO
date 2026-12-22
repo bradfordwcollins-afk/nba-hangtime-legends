@@ -49,7 +49,6 @@
 	.globl	MIL_BENP
 	.globl	ATL_BLAP
 	.globl	CLE_BRAP
-	.globl	BRA_NEJP
 	.globl	HOU_CASP
 	.globl	LAK_CEBP
 	.globl	CHI_PRTP
@@ -103,7 +102,6 @@
 	.globl	BOS_MONP
 	.globl	MOR_UTAP
 	.globl	CHA_MOUP
-	.globl	GLD_MULP
 	.globl	LAC_MURP
 	.globl	MUR_TORP
 	.globl	MUR_VANP
@@ -121,7 +119,6 @@
 	.globl	LAC_RICP
 	.globl	MIL_RESP
 	.globl	REV_VANP
-	.globl	MIL_ROBP
 	.globl	CHI_RODGP
 	.globl	LAC_ROGP
 	.globl	ROG_TORP

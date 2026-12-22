@@ -5183,7 +5183,7 @@ aqnmstr_pct
 	.ref	THR_DET,DETNTHO,AUG_ATL,ATLNAUG
 ;GOLDEN STATE
 	.ref	SPR_GLD,GOLNSPR,KON_ORL,ORLNKON,SMI_GLD,GOLNSMI
-	.ref	MUL_GLD,GOLNMUL
+	.ref	XMUL_MUG,GOLNMUL
 ;HOUSTON
 	.ref	OLA_HOU,HOUNOLA,HAR_COL, HRNGTON ,DRX_HOU,HOUNDRE
 	.ref	WLS_GLD,GOLNWIL
@@ -5200,12 +5200,12 @@ aqnmstr_pct
 	.ref	MOU_MIA,MIANMOU,HRD_MIA,MIANHAR,DAN_MIA,MIANDAN
 ;MILWAUKEE
 	.ref	BAK_MLW,MILNBAK,ALL_COL, ALLEN ,LNG_MIN,MINNLAN
-	.ref	ROB_MLW,MILNROB,RES_MLW,MILNRES
+	.ref	XGRB_MUG,MILNROB,RES_MLW,MILNRES
 ;MINNESOTA
 	.ref	GUG_MIN,MINNGUG,MAR_COL, MARBURY ,GAR_MIN,MINNGAR
 ;NEW JERSEY
 	.ref	GLL_NEJ, NWJNGIL ,KIT_COL, KITTLES ,PAC_WAS,WASNPAC
-	.ref	BRA_NEJ,NWJNBRA,OBA_NEJ,NWJNOBA
+	.ref	XBRA_MUG,NWJNBRA,OBA_NEJ,NWJNOBA
 ;NEW YORK
 	.ref	EWG_NEY,NWYNEWI,WAL_COL, WALLACE ,JON_CHA,CHANJOH
 	.ref	STA_NEY,NWYNSTA,HOU_DET,DETNHOU
@@ -5693,7 +5693,7 @@ sxldtm_plyr_headname
 	.long	XDIR_MUG,29		;Dirk Nowitzki
 	.long	LUK_MUG,30		;Luka Doncic
 	.long	XMFN_MUG,31		;Michael Finley
-	.long	BRA_NEJ,NWJNBRA
+	.long	XBRA_MUG,NWJNBRA
 							;DEN
 	.long	XJOK_MUG,32		;Nikola Jokic
 	.long	XMTB_MUG,33		;Mutumbo
@@ -5709,7 +5709,7 @@ sxldtm_plyr_headname
 							;GSW
 	.long	XSTE_MUG,42		;Stephen Curry
 	.long	XKLA_MUG,43		;Klay Thompson
-	.long	MUL_GLD,GOLNMUL
+	.long	XMUL_MUG,GOLNMUL
 	.long	XWLT_MUG,44		;Wilt Chamberlain
 							;HOU
 	.long	XOLA_MUG,45		;Olajuwon
@@ -5743,7 +5743,7 @@ sxldtm_plyr_headname
 	.long	GIAN_MUG,66		;Giannis Antetokounmpo
 	.long	XMID_MUG,67		;Khris Middleton
 	.long	XALL_MUG,68		;Ray Allen
-	.long	ROB_MLW,MILNROB
+	.long	XGRB_MUG,MILNROB
 	.long	XROB_MUG,69		;Oscar Robertson
 							;MIN
 	.long	XGAR_MUG,70		;Kevin Garnett

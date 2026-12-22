@@ -139,6 +139,32 @@ def move_to_spare():
         print(f"Moved {', '.join(SPARE_HEADS)} to the spare section in {path.name}")
 
 
+# New mugshot slots added after the program ROM filled: their headers / palettes go to the spare section too.
+SPARE_MUGS = ["XBRA_MUG", "XMUL_MUG", "XGRB_MUG"]
+
+
+def move_mugs_to_spare():
+    script_dir = Path(__file__).parent.resolve()
+    import re
+    for fname, sfx in (("MUGSHOT.TBL", ""), ("IMGPAL8.ASM", "P")):
+        path = script_dir / fname
+        if not path.exists():
+            path = script_dir / fname.lower()
+        lines = path.read_text().split("\n")
+        out, inside = [], False
+        names = {m + sfx for m in SPARE_MUGS}
+        for ln in lines:
+            label = re.match(r"^(\w+):", ln)
+            if label and label.group(1) in names and not inside:
+                out += ['\t.sect\t"shit"', "\t.even"]; inside = True
+            elif label and inside and label.group(1) not in names:
+                out += ["\t.text"]; inside = False
+            out.append(ln)
+        if inside: out.append("\t.text")
+        path.write_text("\n".join(out))
+        print(f"Moved {', '.join(SPARE_MUGS)} to the spare section in {path.name}")
+
+
 def patch_names3():
     """The big DREAM TEAM scoreboard name lives in the names3 library but uses the BST18Y big-font palette."""
     import re
@@ -178,6 +204,7 @@ def main():
     make_rom()
     fix_palette()
     move_to_spare()
+    # move_mugs_to_spare()  # spare section (ROMTV) is full; main ROM has room after the old mug palettes were removed
     patch_names3()
 
 

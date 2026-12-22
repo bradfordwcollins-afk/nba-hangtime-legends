@@ -6323,7 +6323,7 @@ our_heads
 	.long	MIL_IND
 	.long	SMI_IND
 	.long	MOU_MIA
-	.long	ROB_MLW
+	.long	XGRB_MUG
 	.long	XEWG_MUG
 	.long	STA_NEY
 	.long	HAR_ORL

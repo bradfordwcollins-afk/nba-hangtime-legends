@@ -229,11 +229,6 @@ BRA_CLE:
 	.long   0505607cH
 	.word   0480H
 	.long   CLE_BRAP
-BRA_NEJ:
-	.word   56,64,0,64
-	.long   0505afe4H
-	.word   080H
-	.long   BRA_NEJP
 CAS_HOU:
 	.word   67,63,0,63
 	.long   0505fb84H
@@ -499,11 +494,6 @@ MOU_MIA:
 	.long   051620dcH
 	.word   0480H
 	.long   CHA_MOUP
-MUL_GLD:
-	.word   68,63,0,63
-	.long   05166dacH
-	.word   0480H
-	.long   GLD_MULP
 MUR_CLP:
 	.word   71,60,0,60
 	.long   0516bf54H
@@ -589,11 +579,6 @@ REV_VAN:
 	.long   051b83ccH
 	.word   080H
 	.long   REV_VANP
-ROB_MLW:
-	.word   68,62,0,62
-	.long   051bd464H
-	.word   0480H
-	.long   MIL_ROBP
 ROD_CHI:
 	.word   65,62,0,62
 	.long   051c23c4H
