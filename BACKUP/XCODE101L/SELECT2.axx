@@ -6314,7 +6314,7 @@ our_heads
 ;Superstar special guests
 	.long	PIP_CHI
 	.long	ROD_CHI
-	.long	JON_CHA
+	.long	XLJO_MUG
 	.long	XGRC_MUG
 	.long	KID_DAL
 	.long	MUT_DEN

@@ -4373,20 +4373,20 @@ player_heads
 ;DJT Start
 ;00 ATLANTA
 	.long	XTAE_MUG,XWIL_MUG
-	.long	XTAE_MUG,BLY_ATL
+	.long	XTAE_MUG,XBLY_MUG
 	.long	XTAE_MUG,XKOR_MUG
 
 	.long	XWIL_MUG,XTAE_MUG
-	.long	XWIL_MUG,BLY_ATL
+	.long	XWIL_MUG,XBLY_MUG
 	.long	XWIL_MUG,XKOR_MUG
 
-	.long	BLY_ATL,XTAE_MUG
-	.long	BLY_ATL,XWIL_MUG
-	.long	BLY_ATL,XKOR_MUG
+	.long	XBLY_MUG,XTAE_MUG
+	.long	XBLY_MUG,XWIL_MUG
+	.long	XBLY_MUG,XKOR_MUG
 
 	.long	XKOR_MUG,XTAE_MUG
 	.long	XKOR_MUG,XWIL_MUG
-	.long	XKOR_MUG,BLY_ATL
+	.long	XKOR_MUG,XBLY_MUG
 
 	.long	0,0
 	.long	0,0
@@ -4424,18 +4424,18 @@ player_heads
 	.long	XPAR_MUG,XTAT_MUG
 
 ;02 CHARLOTTE
-	.long	XBOG_MUG,CUR_CHA
-	.long	XBOG_MUG,JON_CHA
+	.long	XBOG_MUG,XDCU_MUG
+	.long	XBOG_MUG,XLJO_MUG
 	.long	XBOG_MUG,XGRC_MUG
-	.long	CUR_CHA,XBOG_MUG
-	.long	CUR_CHA,JON_CHA
-	.long	CUR_CHA,XGRC_MUG
-	.long	JON_CHA,XBOG_MUG
-	.long	JON_CHA,CUR_CHA
-	.long	JON_CHA,XGRC_MUG
+	.long	XDCU_MUG,XBOG_MUG
+	.long	XDCU_MUG,XLJO_MUG
+	.long	XDCU_MUG,XGRC_MUG
+	.long	XLJO_MUG,XBOG_MUG
+	.long	XLJO_MUG,XDCU_MUG
+	.long	XLJO_MUG,XGRC_MUG
 	.long	XGRC_MUG,XBOG_MUG
-	.long	XGRC_MUG,CUR_CHA
-	.long	XGRC_MUG,JON_CHA
+	.long	XGRC_MUG,XDCU_MUG
+	.long	XGRC_MUG,XLJO_MUG
 	.long	0,0
 	.long	0,0
 	.long	0,0
@@ -5988,7 +5988,7 @@ create_plr_mugshots_tbl
 	.long	KIM_MUG
 	.long	FIFI_MUG
 	.long	GOR
-	.long	JON_CHA
+	.long	XLJO_MUG
 	.long	MIK
 	.long	LIS
 	.long	BAL_MUG

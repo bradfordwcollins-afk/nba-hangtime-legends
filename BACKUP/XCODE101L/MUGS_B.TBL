@@ -19,11 +19,6 @@ HRD_MIA:
 	.long   04f84b7cH
 	.word   0480H
 	.long   GLD_HARP
-JON_CHA:
-	.word   68,59,0,59
-	.long   04f89dccH
-	.word   0480H
-	.long   CHA_JOHP
 KMP_SEA:
 	.word   54,60,0,60
 	.long   04f8e91cH
@@ -219,11 +214,6 @@ BEN_MLW:
 	.long   0504bf7cH
 	.word   080H
 	.long   MIL_BENP
-BLY_ATL:
-	.word   72,64,0,64
-	.long   05050b44H
-	.word   0480H
-	.long   ATL_BLAP
 BRA_CLE:
 	.word   58,62,0,62
 	.long   0505607cH
@@ -249,11 +239,6 @@ COL_PHL:
 	.long   0506ea2cH
 	.word   0480H
 	.long   COL_PHLP
-CUR_CHA:
-	.word   71,63,0,63
-	.long   05073704H
-	.word   0480H
-	.long   CHA_CURP
 DAN_MIA:
 	.word   57,64,0,64
 	.long   050788acH

@@ -6,8 +6,6 @@
 	.global	EWG_NEY
 	.globl	GLD_HARP
 	.global	HRD_MIA
-	.globl	CHA_JOHP
-	.global	JON_CHA
 	.globl	KMP_SEAP
 	.global	KMP_SEA
 	.globl	IND_MILP
@@ -86,8 +84,6 @@
 	.global	BAR_CLP
 	.globl	MIL_BENP
 	.global	BEN_MLW
-	.globl	ATL_BLAP
-	.global	BLY_ATL
 	.globl	CLE_BRAP
 	.global	BRA_CLE
 	.globl	HOU_CASP
@@ -98,8 +94,6 @@
 	.global	CHI_PRT
 	.globl	COL_PHLP
 	.global	COL_PHL
-	.globl	CHA_CURP
-	.global	CUR_CHA
 	.globl	MIA_DANP
 	.global	DAN_MIA
 	.globl	IND_DAVP

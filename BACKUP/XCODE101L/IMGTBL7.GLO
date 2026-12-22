@@ -7,7 +7,6 @@
 	.globl	LAK_DIVP
 	.globl	EWG_NEYP
 	.globl	GLD_HARP
-	.globl	CHA_JOHP
 	.globl	KMP_SEAP
 	.globl	IND_MILP
 	.globl	MLN_UTAP
@@ -47,13 +46,11 @@
 	.globl	BOS_BARP
 	.globl	LAC_BARP
 	.globl	MIL_BENP
-	.globl	ATL_BLAP
 	.globl	CLE_BRAP
 	.globl	HOU_CASP
 	.globl	LAK_CEBP
 	.globl	CHI_PRTP
 	.globl	COL_PHLP
-	.globl	CHA_CURP
 	.globl	MIA_DANP
 	.globl	IND_DAVP
 	.globl	DEL_SANP
