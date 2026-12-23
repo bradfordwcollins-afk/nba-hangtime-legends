@@ -1,72 +1,72 @@
 	.DATA
 TEAMZN30:
-	.long   09c6885dH
+	.long   09c6554bH
 TEAMZN29:
-	.long   09c69333H
+	.long   09c66021H
 TEAMZN28:
-	.long   09c69e09H
+	.long   09c66af7H
 TEAMZN27:
-	.long   09c6a8dfH
+	.long   09c675cdH
 TEAMZN26:
-	.long   09c6b3b5H
+	.long   09c680a3H
 TEAMZN25:
-	.long   09c6be8bH
+	.long   09c68b79H
 TEAMZN24:
-	.long   09c6c961H
+	.long   09c6964fH
 TEAMZN23:
-	.long   09c6d437H
+	.long   09c6a125H
 TEAMZN22:
-	.long   09c6df0dH
+	.long   09c6abfbH
 TEAMZN21:
-	.long   09c6e9e3H
+	.long   09c6b6d1H
 TEAMZN20:
-	.long   09c6f4b9H
+	.long   09c6c1a7H
 TEAMZN19:
-	.long   09c6ff8fH
+	.long   09c6cc7dH
 TEAMZN18:
-	.long   09c70a65H
+	.long   09c6d753H
 TEAMZN17:
-	.long   09c7153bH
+	.long   09c6e229H
 TEAMZN16:
-	.long   09c72011H
+	.long   09c6ecffH
 TEAMZN15:
-	.long   09c72ae7H
+	.long   09c6f7d5H
 TEAMZN14:
-	.long   09c735bdH
+	.long   09c702abH
 TEAMZN13:
-	.long   09c74093H
+	.long   09c70d81H
 TEAMZN12:
-	.long   09c74b69H
+	.long   09c71857H
 TEAMZN11:
-	.long   09c7563fH
+	.long   09c7232dH
 TEAMZN10:
-	.long   09c76115H
+	.long   09c72e03H
 TEAMZN09:
-	.long   09c76bebH
+	.long   09c738d9H
 TEAMZN08:
-	.long   09c776c1H
+	.long   09c743afH
 TEAMZN07:
-	.long   09c78197H
+	.long   09c74e85H
 TEAMZN06:
-	.long   09c78c6dH
+	.long   09c7595bH
 TEAMZN05:
-	.long   09c79743H
+	.long   09c76431H
 TEAMZN04:
-	.long   09c7a219H
+	.long   09c76f07H
 TEAMZN03:
-	.long   09c7acefH
+	.long   09c779ddH
 TEAMZN02:
-	.long   09c7b7c5H
+	.long   09c784b3H
 TEAMZN01:
-	.long   09c7c29bH
+	.long   09c78f89H
 TEAMZN_01r:
 	.word   67,7,0,0
-	.long   09c7c29bH
+	.long   09c78f89H
 	.word   06080H
 	.long   TEAMZ_R_P
 TEAMZN_01b:
 	.word   67,7,0,0
-	.long   09c7c29bH
+	.long   09c78f89H
 	.word   06080H
 	.long   TEAMZ_B_P
 	.TEXT

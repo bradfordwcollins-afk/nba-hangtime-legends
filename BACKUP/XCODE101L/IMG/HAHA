@@ -286,16 +286,16 @@ Image nback9br has 252 colors. Can't fit into 6 bits per pixel.
 Image nback10br has 252 colors. Can't fit into 6 bits per pixel.
 
 Bytes Loaded...
-	IMAGE RAM              3870188 dec	  3B0DEC hex
+	IMAGE RAM              3868554 dec	  3B078A hex
 
-	TOTAL LOAD             3870188 dec	  3B0DEC hex
+	TOTAL LOAD             3868554 dec	  3B078A hex
 
 Bytes Written to Raw File...
-	In IMAGE RAM records      3870188 dec	  3B0DEC hex
+	In IMAGE RAM records      3868554 dec	  3B078A hex
 
-	TOTAL bytes written       3870188 dec	  3B0DEC hex, in 2 records.
+	TOTAL bytes written       3868554 dec	  3B078A hex, in 2 records.
 
-Bytes Represented in Tables ... 3870188 dec 3B0DEC hex
+Bytes Represented in Tables ... 3868554 dec 3B078A hex
 
 5 images were NOT zero-compressed because they are
 	smaller than 10 pixels wide.
