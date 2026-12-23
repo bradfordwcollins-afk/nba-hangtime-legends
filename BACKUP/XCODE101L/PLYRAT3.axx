@@ -102,6 +102,7 @@
 	.globl	XLAN_P
 	.globl	XGRY_P
 	.globl	XEMM_P
+	.globl	XRAL_P
 	.globl	XDWE_P
 	.globl	XMGA_P
 	.globl	XBAN_P
@@ -390,6 +391,7 @@
 	.def	Xlan_h
 	.def	Xgry_h
 	.def	Xemm_h
+	.def	Xral_h
 	.def	Xdwe_h
 	.def	Xmga_h
 	.def	Xban_h
@@ -655,6 +657,8 @@ Xyao_h
 Xtma_h
 	HDMAC	XTMA01	; Jam #12, from NBA Jam 50 (Double Z & Wake)
 
+Xral_h
+	HDMAC	XRAL01	; Ray Allen, stock head scaled to 90%
 Xemm_h
 	HDMAC	XEMM01	; Emme (hidden EMME 0607), from photos
 
