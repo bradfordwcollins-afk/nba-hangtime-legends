@@ -6,8 +6,6 @@
 	.global	EWG_NEY
 	.globl	GLD_HARP
 	.global	HRD_MIA
-	.globl	KMP_SEAP
-	.global	KMP_SEA
 	.globl	IND_MILP
 	.global	MIL_IND
 	.globl	MLN_UTAP
@@ -28,8 +26,6 @@
 	.global	SAL_DIVM
 	.globl	SCH_SEAP
 	.global	SCH_SEA
-	.globl	HOU_SMIP
-	.global	SMT_HOU
 	.globl	STK_UTAP
 	.global	STK_UTA
 	.globl	AND_CHA_P
@@ -92,8 +88,6 @@
 	.global	CEB_LAK
 	.globl	CHI_PRTP
 	.global	CHI_PRT
-	.globl	COL_PHLP
-	.global	COL_PHL
 	.globl	MIA_DANP
 	.global	DAN_MIA
 	.globl	IND_DAVP
@@ -158,8 +152,6 @@
 	.global	JON_SAN
 	.globl	CHI_KERP
 	.global	KER_CHI
-	.globl	DAL_KIDP
-	.global	KID_DAL
 	.globl	KON_ORLP
 	.global	KON_ORL
 	.globl	LAE_MINP
@@ -172,8 +164,6 @@
 	.global	MAR_SAC
 	.globl	MAX_PHLP
 	.global	MAX_PHL
-	.globl	DAL_MCCP
-	.global	MCC_DAL
 	.globl	DEN_MCDP
 	.global	MCD_DEN
 	.globl	IND_MCKP
@@ -182,8 +172,6 @@
 	.global	MIL_CLE
 	.globl	MIL_TORP
 	.global	MIL_TOR
-	.globl	DET_MILP
-	.global	MLS_DET
 	.globl	BOS_MONP
 	.global	MON_BOS
 	.globl	MOR_UTAP
@@ -423,10 +411,6 @@
 	.global	HAR_COL
 	.globl	M_IVER_P
 	.global	IVE_COL
-	.globl	M_KITT_P
-	.global	KIT_COL
-	.globl	M_MARBY_P
-	.global	MAR_COL
 	.globl	M_WALL_P
 	.global	WAL_COL
 ;Added:

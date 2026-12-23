@@ -37,6 +37,7 @@
 	.include	"sel2img.glo"	; trimmed imgtbl.glo (memory)
 	.ref	city_drm,DT_JORDAN,DT_MAGIC,DT_BIRD,DT_BARKLEY,DT_EWING
 	.ref	city_nop,DWEST,HOLIDAY,city_mem,city_bkn,PRESSRAND
+	.ref	LANDON,GREYSON,EMME
 	.ref	bast8_ascii
 	.include	"imgtblp.glo"
 	.include	"imgtbl2.glo"
@@ -2787,14 +2788,14 @@ zpsjteam_data1
 ;FIX!!!
 ;Use name and birthday as pin #
 
-	.word	M_,C_,L_,O_,U_,D_
-	.word	ZER,ZER,ZER,ZER 	;McCLOUD,     george
+	.word	L_,A_,N_,D_,O_,0
+	.word	ZER,FIV,ZER,SIX 	;LANDON (was McCLOUD)
 
-	.word	T_,M_,I_,L_,L_,S_
-	.word	ZER,ZER,ZER,ZER 	;MILLS,       terry
+	.word	G_,R_,E_,Y_,0,0
+	.word	ZER,FIV,ZER,SIX 	;GREYSON (was MILLS)
 
-	.word	K_,S_,M_,I_,T_,H_
-	.word	ZER,ZER,ZER,ZER 	;SMITH,       kenny
+	.word	E_,M_,M_,E_,0,0
+	.word	ZER,SIX,ZER,SEV 	;EMME (was SMITH)
 
 	.word	M_,C_,K_,E_,E_,0
 	.word	ZER,ZER,ZER,ZER 	;McKEE,       derek
@@ -2963,9 +2964,9 @@ zpsjteam_snds
  .word	0100DH,92,1876	;MURESAN,     gheorge
 
 ;New Superstar special guests removed from teams
- .word	0100DH,84,1416	;McCLOUD,     george
- .word	0100DH,76,1448	;MILLS,       terry
- .word	0100DH,64,1496	;SMITH,       kenny
+ .word	03505H,37,2867	;LANDON (was McCLOUD)
+ .word	03505H,37,2867	;GREYSON (was MILLS)
+ .word	03505H,37,2867	;EMME (was SMITH)
  .word	0100DH,77,1512	;McKEE,       derek
  .word	0100DH,60,1961	;CHAPMAN,     rex
  .word	0100DH,69,1592	;BENJAMIN,    benoit
@@ -6223,9 +6224,9 @@ our_names
 	.long	MURESAN
 
 ;New Superstar special guests removed from teams
-	.long	MCCLOUD
-	.long	TMILLS
-	.long	SMITH
+	.long	LANDON		;was MCCLOUD
+	.long	GREYSON		;was TMILLS
+	.long	EMME		;was SMITH
 	.long	MCKEE2
 	.long	CHAPMAN
 	.long	BENJAMIN
@@ -6316,7 +6317,7 @@ our_heads
 	.long	ROD_CHI
 	.long	XLJO_MUG
 	.long	XGRC_MUG
-	.long	KID_DAL
+	.long	XJKD_MUG
 	.long	MUT_DEN
 	.long	HIL_DET
 	.long	OLA_HOU
@@ -6332,15 +6333,15 @@ our_heads
 	.long	ROB_PRT
 	.long	ROB_SAN
 	.long	ELL_SAN
-	.long	KMP_SEA
+	.long	XSKP_MUG
 	.long	MLN_UTA
 	.long	WEB_WAS
 	.long	MUR_WAS
 
 ;New Superstar special guests removed from teams
-	.long	MCC_DAL
-	.long	MLS_DET
-	.long	SMT_HOU
+	.long	XLAN_MUG	;LANDON (was MCC_DAL)
+	.long	XGRY_MUG	;GREYSON (was MLS_DET)
+	.long	XEMM_MUG	;EMME (was SMT_HOU)
 	.long	MCK_IND
 	.long	CHP_MIA
 	.long	BEN_MLW

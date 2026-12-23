@@ -104,6 +104,9 @@
 	.global	city_bkn
 	.global	BRKLN
 	.global	PRESSRAND
+	.global	LANDON
+	.global	GREYSON
+	.global	EMME
 	.global	BARKLEY
 	.global	PORTER
 	.global	MAJERLE

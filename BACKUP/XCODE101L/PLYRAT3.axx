@@ -99,6 +99,9 @@
 	.globl	XTMA_P
 	.globl	XMOR_P
 	.globl	XHOL_P
+	.globl	XLAN_P
+	.globl	XGRY_P
+	.globl	XEMM_P
 	.globl	XDWE_P
 	.globl	XMGA_P
 	.globl	XBAN_P
@@ -384,6 +387,9 @@
 	.def	Xtma_h
 	.def	Xmor_h
 	.def	Xhol_h
+	.def	Xlan_h
+	.def	Xgry_h
+	.def	Xemm_h
 	.def	Xdwe_h
 	.def	Xmga_h
 	.def	Xban_h
@@ -648,6 +654,15 @@ Xyao_h
 
 Xtma_h
 	HDMAC	XTMA01	; Jam #12, from NBA Jam 50 (Double Z & Wake)
+
+Xemm_h
+	HDMAC	XEMM01	; Emme (hidden EMME 0607), from photos
+
+Xgry_h
+	HDMAC	XGRY01	; Greyson (hidden GREY 0506), from photos
+
+Xlan_h
+	HDMAC	XLAN01	; Landon (hidden LANDO 0506), from photos
 
 Xhol_h
 	HDMAC	XHOL01	; Jrue Holiday, from photos (Ja Morant's back angles)

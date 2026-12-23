@@ -158,6 +158,9 @@
 	.def	XTMA_P
 	.def	XMOR_P
 	.def	XHOL_P
+	.def	XLAN_P
+	.def	XGRY_P
+	.def	XEMM_P
 	.def	XDWE_P
 	.def	XMGA_P
 	.def	XBAN_P

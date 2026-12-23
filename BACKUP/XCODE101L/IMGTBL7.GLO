@@ -7,7 +7,6 @@
 	.globl	LAK_DIVP
 	.globl	EWG_NEYP
 	.globl	GLD_HARP
-	.globl	KMP_SEAP
 	.globl	IND_MILP
 	.globl	MLN_UTAP
 	.globl	DEN_MUTP
@@ -18,7 +17,6 @@
 	.globl	ROB_SANP
 	.globl	SAL_DIVP
 	.globl	SCH_SEAP
-	.globl	HOU_SMIP
 	.globl	STK_UTAP
 	.globl	AND_CHA_P
 	.globl	AND_ORLP
@@ -50,7 +48,6 @@
 	.globl	HOU_CASP
 	.globl	LAK_CEBP
 	.globl	CHI_PRTP
-	.globl	COL_PHLP
 	.globl	MIA_DANP
 	.globl	IND_DAVP
 	.globl	DEL_SANP
@@ -83,19 +80,16 @@
 	.globl	LAK_JONP
 	.globl	JON_SANP
 	.globl	CHI_KERP
-	.globl	DAL_KIDP
 	.globl	KON_ORLP
 	.globl	LAE_MINP
 	.globl	CHI_LONP
 	.globl	MAN_PHXP
 	.globl	MAR_SACP
 	.globl	MAX_PHLP
-	.globl	DAL_MCCP
 	.globl	DEN_MCDP
 	.globl	IND_MCKP
 	.globl	CLE_MILP
 	.globl	MIL_TORP
-	.globl	DET_MILP
 	.globl	BOS_MONP
 	.globl	MOR_UTAP
 	.globl	LAC_MURP
@@ -215,8 +209,6 @@
 	.globl	M_HAMR_P
 	.globl	M_HAR_P
 	.globl	M_IVER_P
-	.globl	M_KITT_P
-	.globl	M_MARBY_P
 	.globl	M_WALL_P
 	.globl	FFRAM_O_P
 	.globl	FFRAM_B_P

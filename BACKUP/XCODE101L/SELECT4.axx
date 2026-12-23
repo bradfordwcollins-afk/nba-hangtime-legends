@@ -4785,20 +4785,20 @@ player_heads
 	.long	0,0
 
 ;16 NEW JERSEY
-	.long	KID_DAL,COL_PHL
-	.long	KID_DAL,KIT_COL
-	.long	KID_DAL,MAR_COL
-	.long	COL_PHL,KID_DAL
+	.long	XJKD_MUG,XDCO_MUG
+	.long	XJKD_MUG,XKKT_MUG
+	.long	XJKD_MUG,XSMB_MUG
+	.long	XDCO_MUG,XJKD_MUG
 
-	.long	COL_PHL,KIT_COL
-	.long	COL_PHL,MAR_COL
-	.long	KIT_COL,KID_DAL
-	.long	KIT_COL,COL_PHL
+	.long	XDCO_MUG,XKKT_MUG
+	.long	XDCO_MUG,XSMB_MUG
+	.long	XKKT_MUG,XJKD_MUG
+	.long	XKKT_MUG,XDCO_MUG
 
-	.long	KIT_COL,MAR_COL
-	.long	MAR_COL,KID_DAL
-	.long	MAR_COL,COL_PHL
-	.long	MAR_COL,KIT_COL
+	.long	XKKT_MUG,XSMB_MUG
+	.long	XSMB_MUG,XJKD_MUG
+	.long	XSMB_MUG,XDCO_MUG
+	.long	XSMB_MUG,XKKT_MUG
 
 	.long	0,0
 	.long	0,0
@@ -4995,24 +4995,24 @@ player_heads
 ;24 SEATTLE
 	.long	KDU_MUG,PAY_SEA
 	.long	KDU_MUG,XWES_MUG
-	.long	KDU_MUG,KMP_SEA
+	.long	KDU_MUG,XSKP_MUG
 	.long	KDU_MUG,XSGA_MUG
 	.long	PAY_SEA,KDU_MUG
 	.long	PAY_SEA,XWES_MUG
-	.long	PAY_SEA,KMP_SEA
+	.long	PAY_SEA,XSKP_MUG
 	.long	PAY_SEA,XSGA_MUG
 	.long	XWES_MUG,KDU_MUG
 	.long	XWES_MUG,PAY_SEA
-	.long	XWES_MUG,KMP_SEA
+	.long	XWES_MUG,XSKP_MUG
 	.long	XWES_MUG,XSGA_MUG
-	.long	KMP_SEA,KDU_MUG
-	.long	KMP_SEA,PAY_SEA
-	.long	KMP_SEA,XWES_MUG
-	.long	KMP_SEA,XSGA_MUG
+	.long	XSKP_MUG,KDU_MUG
+	.long	XSKP_MUG,PAY_SEA
+	.long	XSKP_MUG,XWES_MUG
+	.long	XSKP_MUG,XSGA_MUG
 	.long	XSGA_MUG,KDU_MUG
 	.long	XSGA_MUG,PAY_SEA
 	.long	XSGA_MUG,XWES_MUG
-	.long	XSGA_MUG,KMP_SEA
+	.long	XSGA_MUG,XSKP_MUG
 
 ;25 TORONTO
 	.long	XCAR_MUG,XKAW_MUG
@@ -6008,7 +6008,7 @@ create_plr_mugshots_tbl
 	.long	GUIDO
 	.long	GRE
 	.long	PIG
-	.long	KMP_SEA
+	.long	XSKP_MUG
 	.long	CHE_MUG
 	.long	MEL
 	.long	WIZ

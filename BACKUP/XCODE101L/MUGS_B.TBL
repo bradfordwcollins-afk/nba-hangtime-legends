@@ -19,11 +19,6 @@ HRD_MIA:
 	.long   04f84b7cH
 	.word   0480H
 	.long   GLD_HARP
-KMP_SEA:
-	.word   54,60,0,60
-	.long   04f8e91cH
-	.word   080H
-	.long   KMP_SEAP
 MIL_IND:
 	.word   65,62,0,62
 	.long   04f93064H
@@ -74,11 +69,6 @@ SCH_SEA:
 	.long   04fc22d4H
 	.word   080H
 	.long   SCH_SEAP
-SMT_HOU:
-	.word   68,62,0,62
-	.long   04fc71ecH
-	.word   0480H
-	.long   HOU_SMIP
 STK_UTA:
 	.word   66,65,0,65
 	.long   04fcbd6cH
@@ -234,11 +224,6 @@ CHI_PRT:
 	.long   05069d7cH
 	.word   080H
 	.long   CHI_PRTP
-COL_PHL:
-	.word   63,63,0,63
-	.long   0506ea2cH
-	.word   0480H
-	.long   COL_PHLP
 DAN_MIA:
 	.word   57,64,0,64
 	.long   050788acH
@@ -399,11 +384,6 @@ KER_CHI:
 	.long   051123ccH
 	.word   080H
 	.long   CHI_KERP
-KID_DAL:
-	.word   62,63,0,63
-	.long   0511715cH
-	.word   0480H
-	.long   DAL_KIDP
 KON_ORL:
 	.word   69,65,0,65
 	.long   0511c454H
@@ -434,11 +414,6 @@ MAX_PHL:
 	.long   05134adcH
 	.word   0480H
 	.long   MAX_PHLP
-MCC_DAL:
-	.word   57,60,0,60
-	.long   0513a26cH
-	.word   080H
-	.long   DAL_MCCP
 MCD_DEN:
 	.word   55,63,0,63
 	.long   0513efe4H
@@ -459,11 +434,6 @@ MIL_TOR:
 	.long   0514d734H
 	.word   0580H
 	.long   MIL_TORP
-MLS_DET:
-	.word   83,61,0,61
-	.long   05152714H
-	.word   0880H
-	.long   DET_MILP
 MON_BOS:
 	.word   57,63,0,63
 	.long   0515825cH
@@ -1064,16 +1034,6 @@ IVE_COL:
 	.long   053d928cH
 	.word   0480H
 	.long   M_IVER_P
-KIT_COL:
-	.word   53,65,0,65
-	.long   053ded7cH
-	.word   080H
-	.long   M_KITT_P
-MAR_COL:
-	.word   60,65,0,65
-	.long   053e4124H
-	.word   080H
-	.long   M_MARBY_P
 ;MIN_COL:
 ;	.word   63,64,0,64
 ;	.long   053e9484H
