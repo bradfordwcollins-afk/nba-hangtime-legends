@@ -5992,1126 +5992,1126 @@ XTMA16:
 	.long   XTMA_P
 	.text
 XMOR01:
-	.word   30,42,12,36
+	.word   27,38,11,32
 	.long   098dbdbbH
 	.word   04000H
 	.long   XMOR_P
 XMOR02:
-	.word   33,38,15,32
-	.long   098dd16bH
+	.word   31,34,14,29
+	.long   098dcdc3H
 	.word   04000H
 	.long   XMOR_P
 XMOR03:
-	.word   42,38,19,33
-	.long   098de503H
+	.word   39,34,17,30
+	.long   098dde3bH
 	.word   04000H
 	.long   XMOR_P
 XMOR04:
-	.word   35,39,14,34
-	.long   098dfdf3H
+	.word   33,35,13,31
+	.long   098df2f3H
 	.word   04000H
 	.long   XMOR_P
 XMOR05:
-	.word   31,43,16,37
-	.long   098e1347H
+	.word   29,39,14,33
+	.long   098e04ffH
 	.word   04000H
 	.long   XMOR_P
 XMOR06:
-	.word   37,43,25,34
-	.long   098e281bH
+	.word   33,39,22,31
+	.long   098e16abH
 	.word   04000H
 	.long   XMOR_P
 XMOR07:
-	.word   38,38,16,32
-	.long   098e40f7H
+	.word   35,34,14,29
+	.long   098e2ac7H
 	.word   04000H
 	.long   XMOR_P
 XMOR08:
-	.word   43,39,16,33
-	.long   098e5787H
+	.word   39,35,14,30
+	.long   098e3d5fH
 	.word   04000H
 	.long   XMOR_P
 XMOR09:
-	.word   35,42,8,32
-	.long   098e71bbH
+	.word   33,38,7,29
+	.long   098e52b3H
 	.word   04000H
 	.long   XMOR_P
 XMOR10:
-	.word   30,45,14,36
-	.long   098e88b3H
+	.word   27,41,13,32
+	.long   098e664bH
 	.word   04000H
 	.long   XMOR_P
 XMOR11:
-	.word   27,33,14,23
-	.long   098e9dcbH
+	.word   25,30,13,21
+	.long   098e7797H
 	.word   04000H
 	.long   XMOR_P
 XMOR12:
-	.word   41,34,26,32
-	.long   098eabb7H
+	.word   37,31,23,29
+	.long   098e834fH
 	.word   04000H
 	.long   XMOR_P
 XMOR13:
-	.word   39,41,19,28
-	.long   098ec17fH
+	.word   35,37,17,25
+	.long   098e953bH
 	.word   04000H
 	.long   XMOR_P
 XMOR14:
-	.word   37,39,21,34
-	.long   098eda7bH
+	.word   33,35,19,31
+	.long   098ea977H
 	.word   04000H
 	.long   XMOR_P
 XMOR15:
-	.word   31,43,16,38
-	.long   098ef107H
+	.word   29,39,14,34
+	.long   098ebb83H
 	.word   04000H
 	.long   XMOR_P
 XMOR16:
-	.word   38,28,33,18
-	.long   098f05dbH
+	.word   35,25,30,16
+	.long   098ecd2fH
 	.word   04000H
 	.long   XMOR_P
 	.sect	"shit"
 	.even
 XHOL01:
 	.word   27,35,12,29
-	.long   098f167bH
+	.long   098edadbH
 	.word   04000H
 	.long   XHOL_P
 XHOL02:
 	.word   29,35,13,28
-	.long   098f253fH
+	.long   098ee99fH
 	.word   04000H
 	.long   XHOL_P
 XHOL03:
 	.word   33,37,12,32
-	.long   098f351bH
+	.long   098ef97bH
 	.word   04000H
 	.long   XHOL_P
 XHOL04:
 	.word   28,39,11,33
-	.long   098f482fH
+	.long   098f0c8fH
 	.word   04000H
 	.long   XHOL_P
 XHOL05:
 	.word   29,38,15,32
-	.long   098f593fH
+	.long   098f1d9fH
 	.word   04000H
 	.long   XHOL_P
 XHOL06:
 	.word   38,32,24,25
-	.long   098f6a77H
+	.long   098f2ed7H
 	.word   04000H
 	.long   XHOL_P
 XHOL07:
 	.word   33,35,12,27
-	.long   098f7d77H
+	.long   098f41d7H
 	.word   04000H
 	.long   XHOL_P
 XHOL08:
 	.word   35,35,6,27
-	.long   098f8f83H
+	.long   098f53e3H
 	.word   04000H
 	.long   XHOL_P
 XHOL09:
 	.word   32,37,8,27
-	.long   098fa2a7H
+	.long   098f6707H
 	.word   04000H
 	.long   XHOL_P
 XHOL10:
 	.word   28,38,12,29
-	.long   098fb527H
+	.long   098f7987H
 	.word   04000H
 	.long   XHOL_P
 XHOL11:
 	.word   24,35,12,24
-	.long   098fc5c7H
+	.long   098f8a27H
 	.word   04000H
 	.long   XHOL_P
 XHOL12:
 	.word   43,32,24,30
-	.long   098fd2e7H
+	.long   098f9747H
 	.word   04000H
 	.long   XHOL_P
 XHOL13:
 	.word   41,31,21,27
-	.long   098fe867H
+	.long   098facc7H
 	.word   04000H
 	.long   XHOL_P
 XHOL14:
 	.word   31,34,17,29
-	.long   098ffc43H
+	.long   098fc0a3H
 	.word   04000H
 	.long   XHOL_P
 XHOL15:
 	.word   30,34,16,29
-	.long   09900cbbH
+	.long   098fd11bH
 	.word   04000H
 	.long   XHOL_P
 XHOL16:
 	.word   43,33,36,22
-	.long   09901cabH
+	.long   098fe10bH
 	.word   04000H
 	.long   XHOL_P
 	.text
 XLAN01:
 	.word   27,33,12,28
-	.long   099032d7H
+	.long   098ff737H
 	.word   05000H
 	.long   XLAN_P
 XLAN02:
 	.word   29,33,12,27
-	.long   0990443eH
+	.long   0990089eH
 	.word   05000H
 	.long   XLAN_P
 XLAN03:
 	.word   27,33,9,28
-	.long   099056efH
+	.long   09901b4fH
 	.word   05000H
 	.long   XLAN_P
 XLAN04:
 	.word   27,35,10,30
-	.long   09906856H
+	.long   09902cb6H
 	.word   05000H
 	.long   XLAN_P
 XLAN05:
 	.word   26,33,11,28
-	.long   09907acbH
+	.long   09903f2bH
 	.word   05000H
 	.long   XLAN_P
 XLAN06:
 	.word   31,32,21,26
-	.long   09908b8dH
+	.long   09904fedH
 	.word   05000H
 	.long   XLAN_P
 XLAN07:
 	.word   33,36,11,30
-	.long   09909eedH
+	.long   0990634dH
 	.word   05000H
 	.long   XLAN_P
 XLAN08:
 	.word   29,32,5,26
-	.long   0990b621H
+	.long   09907a81H
 	.word   05000H
 	.long   XLAN_P
 XLAN09:
 	.word   26,33,4,25
-	.long   0990c841H
+	.long   09908ca1H
 	.word   05000H
 	.long   XLAN_P
 XLAN10:
 	.word   24,33,10,25
-	.long   0990d903H
+	.long   09909d63H
 	.word   05000H
 	.long   XLAN_P
 XLAN11:
 	.word   25,26,11,14
-	.long   0990e87bH
+	.long   0990acdbH
 	.word   05000H
 	.long   XLAN_P
 XLAN12:
 	.word   32,31,19,28
-	.long   0990f52dH
+	.long   0990b98dH
 	.word   05000H
 	.long   XLAN_P
 XLAN13:
 	.word   32,32,16,28
-	.long   0991088dH
+	.long   0990ccedH
 	.word   05000H
 	.long   XLAN_P
 XLAN14:
 	.word   30,35,16,31
-	.long   09911c8dH
+	.long   0990e0edH
 	.word   05000H
 	.long   XLAN_P
 XLAN15:
 	.word   29,33,14,29
-	.long   0991310fH
+	.long   0990f56fH
 	.word   05000H
 	.long   XLAN_P
 XLAN16:
 	.word   33,27,28,18
-	.long   099143c0H
+	.long   09910820H
 	.word   05000H
 	.long   XLAN_P
 XGRY01:
 	.word   26,33,12,28
-	.long   09915527H
+	.long   09911987H
 	.word   05000H
 	.long   XGRY_P
 XGRY02:
 	.word   28,30,12,24
-	.long   099165e9H
+	.long   09912a49H
 	.word   05000H
 	.long   XGRY_P
 XGRY03:
 	.word   25,33,9,28
-	.long   09917651H
+	.long   09913ab1H
 	.word   05000H
 	.long   XGRY_P
 XGRY04:
 	.word   26,35,10,30
-	.long   0991866eH
+	.long   09914aceH
 	.word   05000H
 	.long   XGRY_P
 XGRY05:
 	.word   25,33,12,28
-	.long   09919834H
+	.long   09915c94H
 	.word   05000H
 	.long   XGRY_P
 XGRY06:
 	.word   31,31,21,25
-	.long   0991a851H
+	.long   09916cb1H
 	.word   05000H
 	.long   XGRY_P
 XGRY07:
 	.word   31,35,10,29
-	.long   0991bb16H
+	.long   09917f76H
 	.word   05000H
 	.long   XGRY_P
 XGRY08:
 	.word   29,31,6,25
-	.long   0991d047H
+	.long   099194a7H
 	.word   05000H
 	.long   XGRY_P
 XGRY09:
 	.word   25,34,4,26
-	.long   0991e1d6H
+	.long   0991a636H
 	.word   05000H
 	.long   XGRY_P
 XGRY10:
 	.word   24,33,10,25
-	.long   0991f270H
+	.long   0991b6d0H
 	.word   05000H
 	.long   XGRY_P
 XGRY11:
 	.word   25,25,11,13
-	.long   099201e8H
+	.long   0991c648H
 	.word   05000H
 	.long   XGRY_P
 XGRY12:
 	.word   31,31,16,25
-	.long   09920e1dH
+	.long   0991d27dH
 	.word   05000H
 	.long   XGRY_P
 XGRY13:
 	.word   29,32,15,28
-	.long   099220e2H
+	.long   0991e542H
 	.word   05000H
 	.long   XGRY_P
 XGRY14:
 	.word   29,35,16,31
-	.long   09923302H
+	.long   0991f762H
 	.word   05000H
 	.long   XGRY_P
 XGRY15:
 	.word   27,33,13,29
-	.long   099246d5H
+	.long   09920b35H
 	.word   05000H
 	.long   XGRY_P
 XGRY16:
 	.word   33,26,28,17
-	.long   0992583cH
+	.long   09921c9cH
 	.word   05000H
 	.long   XGRY_P
 XEMM01:
 	.word   25,36,11,27
-	.long   099268feH
+	.long   09922d5eH
 	.word   05000H
 	.long   XEMM_P
 XEMM02:
 	.word   33,35,16,26
-	.long   09927a92H
+	.long   09923ef2H
 	.word   05000H
 	.long   XEMM_P
 XEMM03:
 	.word   34,37,13,24
-	.long   09929121H
+	.long   09925581H
 	.word   05000H
 	.long   XEMM_P
 XEMM04:
 	.word   28,34,11,29
-	.long   0992a9b3H
+	.long   09926e13H
 	.word   05000H
 	.long   XEMM_P
 XEMM05:
 	.word   24,33,11,27
-	.long   0992bc4bH
+	.long   099280abH
 	.word   05000H
 	.long   XEMM_P
 XEMM06:
 	.word   31,31,23,27
-	.long   0992cbc3H
+	.long   09929023H
 	.word   05000H
 	.long   XEMM_P
 XEMM07:
 	.word   28,40,9,29
-	.long   0992de88H
+	.long   0992a2e8H
 	.word   05000H
 	.long   XEMM_P
 XEMM08:
 	.word   34,36,9,25
-	.long   0992f468H
+	.long   0992b8c8H
 	.word   05000H
 	.long   XEMM_P
 XEMM09:
 	.word   28,33,5,25
-	.long   09930c50H
+	.long   0992d0b0H
 	.word   05000H
 	.long   XEMM_P
 XEMM10:
 	.word   22,33,9,25
-	.long   09931e5cH
+	.long   0992e2bcH
 	.word   05000H
 	.long   XEMM_P
 XEMM11:
 	.word   24,26,11,14
-	.long   09932c8aH
+	.long   0992f0eaH
 	.word   05000H
 	.long   XEMM_P
 XEMM12:
 	.word   33,29,18,27
-	.long   099338baH
+	.long   0992fd1aH
 	.word   05000H
 	.long   XEMM_P
 XEMM13:
 	.word   35,35,19,24
-	.long   09934b6bH
+	.long   09930fcbH
 	.word   05000H
 	.long   XEMM_P
 XEMM14:
 	.word   30,35,17,31
-	.long   09936358H
+	.long   099327b8H
 	.word   05000H
 	.long   XEMM_P
 XEMM15:
 	.word   26,34,12,29
-	.long   099377daH
+	.long   09933c3aH
 	.word   05000H
 	.long   XEMM_P
 XEMM16:
 	.word   29,31,26,20
-	.long   0993891eH
+	.long   09934d7eH
 	.word   05000H
 	.long   XEMM_P
 XRAL01:
 	.word   25,31,12,27
-	.long   09939aadH
+	.long   09935f0dH
 	.word   00H
 	.long   XRAL_P
 XRAL02:
 	.word   25,32,10,29
-	.long   0993b2e5H
+	.long   09937745H
 	.word   00H
 	.long   XRAL_P
 XRAL03:
 	.word   31,33,9,28
-	.long   0993cbe5H
+	.long   09939045H
 	.word   00H
 	.long   XRAL_P
 XRAL04:
 	.word   23,33,6,29
-	.long   0993ebddH
+	.long   0993b03dH
 	.word   00H
 	.long   XRAL_P
 XRAL05:
 	.word   25,34,12,31
-	.long   09940395H
+	.long   0993c7f5H
 	.word   00H
 	.long   XRAL_P
 XRAL06:
 	.word   31,31,21,25
-	.long   09941e25H
+	.long   0993e285H
 	.word   00H
 	.long   XRAL_P
 XRAL07:
 	.word   27,33,3,24
-	.long   09943c2dH
+	.long   0994008dH
 	.word   00H
 	.long   XRAL_P
 XRAL08:
 	.word   31,33,1,22
-	.long   09945805H
+	.long   09941c65H
 	.word   00H
 	.long   XRAL_P
 XRAL09:
 	.word   23,33,3,25
-	.long   099477fdH
+	.long   09943c5dH
 	.word   00H
 	.long   XRAL_P
 XRAL10:
 	.word   23,33,12,28
-	.long   09948fb5H
+	.long   09945415H
 	.word   00H
 	.long   XRAL_P
 XRAL11:
 	.word   23,25,11,16
-	.long   0994a76dH
+	.long   09946bcdH
 	.word   00H
 	.long   XRAL_P
 XRAL12:
 	.word   33,31,17,26
-	.long   0994b965H
+	.long   09947dc5H
 	.word   00H
 	.long   XRAL_P
 XRAL13:
-	.word   35,30,23,25
-	.long   0994d95dH
+	.word   35,30,17,26
+	.long   09949dbdH
 	.word   00H
 	.long   XRAL_P
 XRAL14:
 	.word   29,33,14,29
-	.long   0994fa2dH
+	.long   0994be8dH
 	.word   00H
 	.long   XRAL_P
 XRAL15:
 	.word   25,31,11,28
-	.long   09951815H
+	.long   0994dc75H
 	.word   00H
 	.long   XRAL_P
 XRAL16:
 	.word   33,31,30,19
-	.long   0995304dH
+	.long   0994f4adH
 	.word   00H
 	.long   XRAL_P
 XMGA01:
 	.word   23,35,10,30
-	.long   09955045H
+	.long   099514a5H
 	.word   05000H
 	.long   XMGA_P
 XMGA02:
 	.word   25,33,11,28
-	.long   09955ffeH
+	.long   0995245eH
 	.word   05000H
 	.long   XMGA_P
 XMGA03:
 	.word   30,35,11,30
-	.long   0995701bH
+	.long   0995347bH
 	.word   05000H
 	.long   XMGA_P
 XMGA04:
 	.word   25,35,9,30
-	.long   0995849dH
+	.long   099548fdH
 	.word   05000H
 	.long   XMGA_P
 XMGA05:
 	.word   24,37,11,32
-	.long   099595b4H
+	.long   09955a14H
 	.word   05000H
 	.long   XMGA_P
 XMGA06:
 	.word   32,32,22,25
-	.long   0995a70cH
+	.long   09956b6cH
 	.word   05000H
 	.long   XMGA_P
 XMGA07:
 	.word   29,34,10,28
-	.long   0995bb0cH
+	.long   09957f6cH
 	.word   05000H
 	.long   XMGA_P
 XMGA08:
 	.word   31,33,5,27
-	.long   0995ce4eH
+	.long   099592aeH
 	.word   05000H
 	.long   XMGA_P
 XMGA09:
 	.word   25,37,3,29
-	.long   0995e249H
+	.long   0995a6a9H
 	.word   05000H
 	.long   XMGA_P
 XMGA10:
 	.word   24,36,10,28
-	.long   0995f45aH
+	.long   0995b8baH
 	.word   05000H
 	.long   XMGA_P
 XMGA11:
 	.word   22,28,11,17
-	.long   0996053aH
+	.long   0995c99aH
 	.word   05000H
 	.long   XMGA_P
 XMGA12:
 	.word   37,27,20,25
-	.long   09961142H
+	.long   0995d5a2H
 	.word   05000H
 	.long   XMGA_P
 XMGA13:
 	.word   35,33,18,29
-	.long   099624c5H
+	.long   0995e925H
 	.word   05000H
 	.long   XMGA_P
 XMGA14:
 	.word   26,35,14,31
-	.long   09963b54H
+	.long   0995ffb4H
 	.word   05000H
 	.long   XMGA_P
 XMGA15:
 	.word   23,36,11,31
-	.long   09964d1aH
+	.long   0996117aH
 	.word   05000H
 	.long   XMGA_P
 XMGA16:
 	.word   33,28,28,18
-	.long   09965d46H
+	.long   099621a6H
 	.word   05000H
 	.long   XMGA_P
 XBAN01:
 	.word   23,36,10,31
-	.long   09966f52H
+	.long   099633b2H
 	.word   05000H
 	.long   XBAN_P
 XBAN02:
 	.word   26,32,11,27
-	.long   09967f7eH
+	.long   099643deH
 	.word   05000H
 	.long   XBAN_P
 XBAN03:
 	.word   30,34,10,29
-	.long   09968fbeH
+	.long   0996541eH
 	.word   05000H
 	.long   XBAN_P
 XBAN04:
 	.word   26,35,10,30
-	.long   0996a3aaH
+	.long   0996680aH
 	.word   05000H
 	.long   XBAN_P
 XBAN05:
 	.word   24,37,11,32
-	.long   0996b570H
+	.long   099679d0H
 	.word   05000H
 	.long   XBAN_P
 XBAN06:
 	.word   31,29,22,25
-	.long   0996c6c8H
+	.long   09968b28H
 	.word   05000H
 	.long   XBAN_P
 XBAN07:
 	.word   30,33,10,27
-	.long   0996d857H
+	.long   09969cb7H
 	.word   05000H
 	.long   XBAN_P
 XBAN08:
 	.word   30,34,4,27
-	.long   0996ebadH
+	.long   0996b00dH
 	.word   05000H
 	.long   XBAN_P
 XBAN09:
 	.word   25,37,3,29
-	.long   0996ff99H
+	.long   0996c3f9H
 	.word   05000H
 	.long   XBAN_P
 XBAN10:
 	.word   23,39,9,30
-	.long   099711aaH
+	.long   0996d60aH
 	.word   05000H
 	.long   XBAN_P
 XBAN11:
 	.word   23,26,11,15
-	.long   0997232fH
+	.long   0996e78fH
 	.word   05000H
 	.long   XBAN_P
 XBAN12:
 	.word   35,25,20,23
-	.long   09972eddH
+	.long   0996f33dH
 	.word   05000H
 	.long   XBAN_P
 XBAN13:
 	.word   35,32,18,28
-	.long   09973ff4H
+	.long   09970454H
 	.word   05000H
 	.long   XBAN_P
 XBAN14:
 	.word   27,34,14,30
-	.long   099755d4H
+	.long   09971a34H
 	.word   05000H
 	.long   XBAN_P
 XBAN15:
 	.word   22,38,11,33
-	.long   099767c2H
+	.long   09972c22H
 	.word   05000H
 	.long   XBAN_P
 XBAN16:
 	.word   36,28,31,18
-	.long   09977816H
+	.long   09973c76H
 	.word   05000H
 	.long   XBAN_P
 XZRA01:
 	.word   25,32,12,28
-	.long   09978bc6H
+	.long   09975026H
 	.word   05000H
 	.long   XZRA_P
 XZRA02:
 	.word   27,31,12,26
-	.long   09979b66H
+	.long   09975fc6H
 	.word   05000H
 	.long   XZRA_P
 XZRA03:
 	.word   32,32,12,27
-	.long   0997abbfH
+	.long   0997701fH
 	.word   05000H
 	.long   XZRA_P
 XZRA04:
 	.word   27,34,10,29
-	.long   0997bfbfH
+	.long   0997841fH
 	.word   05000H
 	.long   XZRA_P
 XZRA05:
 	.word   26,34,12,28
-	.long   0997d1adH
+	.long   0997960dH
 	.word   05000H
 	.long   XZRA_P
 XZRA06:
 	.word   33,30,23,23
-	.long   0997e2f1H
+	.long   0997a751H
 	.word   05000H
 	.long   XZRA_P
 XZRA07:
 	.word   29,33,13,27
-	.long   0997f647H
+	.long   0997baa7H
 	.word   05000H
 	.long   XZRA_P
 XZRA08:
 	.word   30,34,2,27
-	.long   099808f8H
+	.long   0997cd58H
 	.word   05000H
 	.long   XZRA_P
 XZRA09:
 	.word   28,34,3,26
-	.long   09981ce4H
+	.long   0997e144H
 	.word   05000H
 	.long   XZRA_P
 XZRA10:
 	.word   25,34,10,26
-	.long   09982f7cH
+	.long   0997f3dcH
 	.word   05000H
 	.long   XZRA_P
 XZRA11:
 	.word   25,24,12,14
-	.long   09984016H
+	.long   09980476H
 	.word   05000H
 	.long   XZRA_P
 XZRA12:
 	.word   35,26,14,24
-	.long   09984bceH
+	.long   0998102eH
 	.word   05000H
 	.long   XZRA_P
 XZRA13:
 	.word   37,31,19,27
-	.long   09985d94H
+	.long   099821f4H
 	.word   05000H
 	.long   XZRA_P
 XZRA14:
 	.word   29,32,16,28
-	.long   099873fbH
+	.long   0998385bH
 	.word   05000H
 	.long   XZRA_P
 XZRA15:
 	.word   27,32,14,28
-	.long   0998861bH
+	.long   09984a7bH
 	.word   05000H
 	.long   XZRA_P
 XZRA16:
 	.word   34,30,29,19
-	.long   099896fbH
+	.long   09985b5bH
 	.word   05000H
 	.long   XZRA_P
 XDUN01:
 	.word   24,34,11,29
-	.long   0998aae7H
+	.long   09986f47H
 	.word   05000H
 	.long   XDUN_P
 XDUN02:
 	.word   25,34,12,28
-	.long   0998bad7H
+	.long   09987f37H
 	.word   05000H
 	.long   XDUN_P
 XDUN03:
 	.word   28,37,9,32
-	.long   0998cb71H
+	.long   09988fd1H
 	.word   05000H
 	.long   XDUN_P
 XDUN04:
 	.word   26,35,10,30
-	.long   0998dfadH
+	.long   0998a40dH
 	.word   05000H
 	.long   XDUN_P
 XDUN05:
 	.word   23,37,10,32
-	.long   0998f173H
+	.long   0998b5d3H
 	.word   05000H
 	.long   XDUN_P
 XDUN06:
 	.word   31,33,23,27
-	.long   09990212H
+	.long   0998c672H
 	.word   05000H
 	.long   XDUN_P
 XDUN07:
 	.word   31,35,9,28
-	.long   0999160dH
+	.long   0998da6dH
 	.word   05000H
 	.long   XDUN_P
 XDUN08:
 	.word   31,33,3,27
-	.long   09992b3eH
+	.long   0998ef9eH
 	.word   05000H
 	.long   XDUN_P
 XDUN09:
 	.word   26,36,4,28
-	.long   09993f39H
+	.long   09990399H
 	.word   05000H
 	.long   XDUN_P
 XDUN10:
 	.word   24,36,10,28
-	.long   09995181H
+	.long   099915e1H
 	.word   05000H
 	.long   XDUN_P
 XDUN11:
 	.word   21,29,10,19
-	.long   09996261H
+	.long   099926c1H
 	.word   05000H
 	.long   XDUN_P
 XDUN12:
 	.word   35,24,20,22
-	.long   09996e46H
+	.long   099932a6H
 	.word   05000H
 	.long   XDUN_P
 XDUN13:
 	.word   33,34,16,30
-	.long   09997eaeH
+	.long   0999430eH
 	.word   05000H
 	.long   XDUN_P
 XDUN14:
 	.word   26,36,14,32
-	.long   09999498H
+	.long   099958f8H
 	.word   05000H
 	.long   XDUN_P
 XDUN15:
 	.word   24,35,12,30
-	.long   0999a6e0H
+	.long   09996b40H
 	.word   05000H
 	.long   XDUN_P
 XDUN16:
 	.word   34,27,28,17
-	.long   0999b748H
+	.long   09997ba8H
 	.word   05000H
 	.long   XDUN_P
 XPRK01:
 	.word   23,34,10,29
-	.long   0999c936H
+	.long   09998d96H
 	.word   05000H
 	.long   XPRK_P
 XPRK02:
 	.word   25,33,12,28
-	.long   0999d87cH
+	.long   09999cdcH
 	.word   05000H
 	.long   XPRK_P
 XPRK03:
 	.word   28,36,9,31
-	.long   0999e899H
+	.long   0999acf9H
 	.word   05000H
 	.long   XPRK_P
 XPRK04:
 	.word   25,37,9,32
-	.long   0999fc49H
+	.long   0999c0a9H
 	.word   05000H
 	.long   XPRK_P
 XPRK05:
 	.word   24,36,11,31
-	.long   099a0e5aH
+	.long   0999d2baH
 	.word   05000H
 	.long   XPRK_P
 XPRK06:
 	.word   30,35,20,28
-	.long   099a1f3aH
+	.long   0999e39aH
 	.word   05000H
 	.long   XPRK_P
 XPRK07:
 	.word   30,32,13,26
-	.long   099a33bcH
+	.long   0999f81cH
 	.word   05000H
 	.long   XPRK_P
 XPRK08:
 	.word   31,34,2,27
-	.long   099a467cH
+	.long   099a0adcH
 	.word   05000H
 	.long   XPRK_P
 XPRK09:
 	.word   26,36,4,28
-	.long   099a5b12H
+	.long   099a1f72H
 	.word   05000H
 	.long   XPRK_P
 XPRK10:
 	.word   24,36,10,28
-	.long   099a6d5aH
+	.long   099a31baH
 	.word   05000H
 	.long   XPRK_P
 XPRK11:
 	.word   22,27,10,17
-	.long   099a7e3aH
+	.long   099a429aH
 	.word   05000H
 	.long   XPRK_P
 XPRK12:
 	.word   33,24,19,22
-	.long   099a89d4H
+	.long   099a4e34H
 	.word   05000H
 	.long   XPRK_P
 XPRK13:
 	.word   33,33,17,29
-	.long   099a994cH
+	.long   099a5dacH
 	.word   05000H
 	.long   XPRK_P
 XPRK14:
 	.word   25,37,13,33
-	.long   099aae91H
+	.long   099a72f1H
 	.word   05000H
 	.long   XPRK_P
 XPRK15:
 	.word   24,36,12,31
-	.long   099ac0a2H
+	.long   099a8502H
 	.word   05000H
 	.long   XPRK_P
 XPRK16:
 	.word   35,27,29,17
-	.long   099ad182H
+	.long   099a95e2H
 	.word   05000H
 	.long   XPRK_P
 XMAN01:
 	.word   24,37,11,33
-	.long   099ae3f7H
+	.long   099aa857H
 	.word   05000H
 	.long   XMAN_P
 XMAN02:
 	.word   26,36,13,30
-	.long   099af54fH
+	.long   099ab9afH
 	.word   05000H
 	.long   XMAN_P
 XMAN03:
 	.word   32,37,10,32
-	.long   099b0797H
+	.long   099acbf7H
 	.word   05000H
 	.long   XMAN_P
 XMAN04:
 	.word   26,37,10,32
-	.long   099b1eb7H
+	.long   099ae317H
 	.word   05000H
 	.long   XMAN_P
 XMAN05:
 	.word   26,37,11,32
-	.long   099b3181H
+	.long   099af5e1H
 	.word   05000H
 	.long   XMAN_P
 XMAN06:
 	.word   35,29,25,26
-	.long   099b444bH
+	.long   099b08abH
 	.word   05000H
 	.long   XMAN_P
 XMAN07:
 	.word   27,36,8,30
-	.long   099b581eH
+	.long   099b1c7eH
 	.word   05000H
 	.long   XMAN_P
 XMAN08:
 	.word   33,36,5,29
-	.long   099b6b1aH
+	.long   099b2f7aH
 	.word   05000H
 	.long   XMAN_P
 XMAN09:
 	.word   29,36,6,28
-	.long   099b824eH
+	.long   099b46aeH
 	.word   05000H
 	.long   XMAN_P
 XMAN10:
 	.word   25,38,10,29
-	.long   099b96b2H
+	.long   099b5b12H
 	.word   05000H
 	.long   XMAN_P
 XMAN11:
 	.word   22,30,10,19
-	.long   099ba940H
+	.long   099b6da0H
 	.word   05000H
 	.long   XMAN_P
 XMAN12:
 	.word   35,27,21,25
-	.long   099bb624H
+	.long   099b7a84H
 	.word   05000H
 	.long   XMAN_P
 XMAN13:
 	.word   35,36,18,32
-	.long   099bc899H
+	.long   099b8cf9H
 	.word   05000H
 	.long   XMAN_P
 XMAN14:
 	.word   27,37,14,33
-	.long   099be135H
+	.long   099ba595H
 	.word   05000H
 	.long   XMAN_P
 XMAN15:
 	.word   26,37,13,33
-	.long   099bf4b8H
+	.long   099bb918H
 	.word   05000H
 	.long   XMAN_P
 XMAN16:
 	.word   36,29,31,19
-	.long   099c0782H
+	.long   099bcbe2H
 	.word   05000H
 	.long   XMAN_P
 XWEM01:
 	.word   24,33,11,29
-	.long   099c1be6H
+	.long   099be046H
 	.word   05000H
 	.long   XWEM_P
 XWEM02:
 	.word   25,34,11,28
-	.long   099c2b5eH
+	.long   099befbeH
 	.word   05000H
 	.long   XWEM_P
 XWEM03:
 	.word   30,34,9,28
-	.long   099c3bf8H
+	.long   099c0058H
 	.word   05000H
 	.long   XWEM_P
 XWEM04:
 	.word   27,34,10,29
-	.long   099c4fe4H
+	.long   099c1444H
 	.word   05000H
 	.long   XWEM_P
 XWEM05:
 	.word   25,35,12,30
-	.long   099c61d2H
+	.long   099c2632H
 	.word   05000H
 	.long   XWEM_P
 XWEM06:
 	.word   32,32,23,26
-	.long   099c72e9H
+	.long   099c3749H
 	.word   05000H
 	.long   XWEM_P
 XWEM07:
 	.word   26,37,9,30
-	.long   099c86e9H
+	.long   099c4b49H
 	.word   05000H
 	.long   XWEM_P
 XWEM08:
 	.word   32,33,4,27
-	.long   099c99b3H
+	.long   099c5e13H
 	.word   05000H
 	.long   XWEM_P
 XWEM09:
 	.word   28,34,3,26
-	.long   099cae53H
+	.long   099c72b3H
 	.word   05000H
 	.long   XWEM_P
 XWEM10:
 	.word   25,35,10,27
-	.long   099cc0ebH
+	.long   099c854bH
 	.word   05000H
 	.long   XWEM_P
 XWEM11:
 	.word   26,23,12,14
-	.long   099cd202H
+	.long   099c9662H
 	.word   05000H
 	.long   XWEM_P
 XWEM12:
 	.word   35,30,19,26
-	.long   099cddb0H
+	.long   099ca210H
 	.word   05000H
 	.long   XWEM_P
 XWEM13:
 	.word   35,26,17,24
-	.long   099cf232H
+	.long   099cb692H
 	.word   05000H
 	.long   XWEM_P
 XWEM14:
 	.word   33,28,15,26
-	.long   099d03f8H
+	.long   099cc858H
 	.word   05000H
 	.long   XWEM_P
 XWEM15:
 	.word   29,30,15,26
-	.long   099d1604H
+	.long   099cda64H
 	.word   05000H
 	.long   XWEM_P
 XWEM16:
 	.word   35,29,30,19
-	.long   099d2702H
+	.long   099ceb62H
 	.word   05000H
 	.long   XWEM_P
 XDWE01:
 	.word   23,35,10,30
-	.long   099d3ad5H
+	.long   099cff35H
 	.word   05000H
 	.long   XDWE_P
 XDWE02:
 	.word   24,35,10,29
-	.long   099d4a8eH
+	.long   099d0eeeH
 	.word   05000H
 	.long   XDWE_P
 XDWE03:
 	.word   29,35,8,30
-	.long   099d5af6H
+	.long   099d1f56H
 	.word   05000H
 	.long   XDWE_P
 XDWE04:
 	.word   25,36,9,31
-	.long   099d6ec9H
+	.long   099d3329H
 	.word   05000H
 	.long   XDWE_P
 XDWE05:
 	.word   24,37,12,32
-	.long   099d805dH
+	.long   099d44bdH
 	.word   05000H
 	.long   XDWE_P
 XDWE06:
 	.word   33,31,23,24
-	.long   099d91b5H
+	.long   099d5615H
 	.word   05000H
 	.long   XDWE_P
 XDWE07:
 	.word   27,36,10,30
-	.long   099da5b0H
+	.long   099d6a10H
 	.word   05000H
 	.long   XDWE_P
 XDWE08:
 	.word   31,34,5,27
-	.long   099db8acH
+	.long   099d7d0cH
 	.word   05000H
 	.long   XDWE_P
 XDWE09:
 	.word   26,36,5,28
-	.long   099dcd42H
+	.long   099d91a2H
 	.word   05000H
 	.long   XDWE_P
 XDWE10:
 	.word   23,38,9,29
-	.long   099ddf8aH
+	.long   099da3eaH
 	.word   05000H
 	.long   XDWE_P
 XDWE11:
 	.word   20,29,10,17
-	.long   099df09cH
+	.long   099db4fcH
 	.word   05000H
 	.long   XDWE_P
 XDWE12:
 	.word   37,26,21,24
-	.long   099dfbf0H
+	.long   099dc050H
 	.word   05000H
 	.long   XDWE_P
 XDWE13:
 	.word   33,33,17,29
-	.long   099e0ebaH
+	.long   099dd31aH
 	.word   05000H
 	.long   XDWE_P
 XDWE14:
 	.word   26,36,14,32
-	.long   099e23ffH
+	.long   099de85fH
 	.word   05000H
 	.long   XDWE_P
 XDWE15:
 	.word   24,36,11,31
-	.long   099e3647H
+	.long   099dfaa7H
 	.word   05000H
 	.long   XDWE_P
 XDWE16:
 	.word   35,27,29,17
-	.long   099e4727H
+	.long   099e0b87H
 	.word   05000H
 	.long   XDWE_P
 	.TEXT
