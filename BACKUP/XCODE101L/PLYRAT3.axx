@@ -103,6 +103,8 @@
 	.globl	XGRY_P
 	.globl	XEMM_P
 	.globl	XRAL_P
+	.globl	XBAR_P
+	.globl	XBRD_P
 	.globl	XDWE_P
 	.globl	XMGA_P
 	.globl	XBAN_P
@@ -432,13 +434,13 @@ oneal_h
 	HDMAC2	ONEAL01
 
 Barkley_h
-	HDMAC2	BARKLEY1
+	HDMAC	XBAR01	; Barkley full 16-angle head built from his 5 images
 	
 Magic_h
 	HDMAC2	MAG01
 
 Bird_h
-	HDMAC2	BIRD01
+	HDMAC	XBRD01	; Bird full 16-angle head built from his 5 images, 85% size
 	
 Arnold_h
 	HDMAC2	ARNOLD01

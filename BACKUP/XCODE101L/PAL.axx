@@ -162,6 +162,8 @@
 	.def	XGRY_P
 	.def	XEMM_P
 	.def	XRAL_P
+	.def	XBAR_P
+	.def	XBRD_P
 	.def	XDWE_P
 	.def	XMGA_P
 	.def	XBAN_P

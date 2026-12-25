@@ -1,567 +1,567 @@
 	.DATA
 RAIDEN:
 	.word   39,10,17,0
-	.long   09d495f1H
+	.long   09d74636H
 	.word   03000H
 	.long   BAST_Y_P
 SCORPION:
 	.word   53,10,24,0
-	.long   09d49a83H
+	.long   09d74ac8H
 	.word   03000H
 	.long   BAST_Y_P
 SUBZER:
 	.word   53,10,26,0
-	.long   09d4a0b9H
+	.long   09d750feH
 	.word   03000H
 	.long   BAST_Y_P
 REPTILE:
 	.word   43,10,20,0
-	.long   09d4a6efH
+	.long   09d75734H
 	.word   03000H
 	.long   BAST_Y_P
 SM0K3:
 	.word   38,10,17,0
-	.long   09d4abf9H
+	.long   09d75c3eH
 	.word   03000H
 	.long   BAST_Y_P
 JORDAN:
 	.word   43,10,20,0
-	.long   09d4b06dH
+	.long   09d760b2H
 	.word   03000H
 	.long   BAST_Y_P
 BRYANT:
 	.word   44,10,21,0
-	.long   09d4b577H
+	.long   09d765bcH
 	.word   03000H
 	.long   BAST_Y_P
 ONEAL:
 	.word   38,10,17,0
-	.long   09d4ba9fH
+	.long   09d76ae4H
 	.word   03000H
 	.long   BAST_Y_P
 BIRD:
 	.word   25,10,10,0
-	.long   09d4bf13H
+	.long   09d76f58H
 	.word   03000H
 	.long   BAST_Y_P
 TERMINATOR:
 	.word   32,10,16,0
-	.long   09d4c201H
+	.long   09d77246H
 	.word   03000H
 	.long   BAST_Y_P
 ARNOLD:
 	.word   43,10,22,0
-	.long   09d4c5c1H
+	.long   09d77606H
 	.word   03000H
 	.long   BAST_Y_P
 WALKER:
 	.word   45,10,22,0
-	.long   09d4cacbH
+	.long   09d77b10H
 	.word   03000H
 	.long   BAST_Y_P
 ELLIS:
 	.word   38,10,17,0
-	.long   09d4d011H
+	.long   09d78056H
 	.word   03000H
 	.long   BAST_Y_P
 D_ELLIS:
 	.word   39,10,16,0
-	.long   09d4d485H
+	.long   09d784caH
 	.word   03000H
 	.long   BAST_Y_P
 GIANNIS:
 	.word   43,10,21,0
-	.long   09d4d917H
+	.long   09d7895cH
 	.word   03000H
 	.long   BAST_Y_P
 KAREEM:
 	.word   45,10,22,0
-	.long   09d4de21H
+	.long   09d78e66H
 	.word   03000H
 	.long   BAST_Y_P
 DURANT:
 	.word   45,10,22,0
-	.long   09d4e367H
+	.long   09d793acH
 	.word   03000H
 	.long   BAST_Y_P
 LEBRON:
 	.word   41,10,20,0
-	.long   09d4e8adH
+	.long   09d798f2H
 	.word   03000H
 	.long   BAST_Y_P
 LUKA:
 	.word   30,10,14,0
-	.long   09d4ed7bH
+	.long   09d79dc0H
 	.word   03000H
 	.long   BAST_Y_P
 EMBIID:
 	.word   36,10,17,0
-	.long   09d4f0ffH
+	.long   09d7a144H
 	.word   03000H
 	.long   BAST_Y_P
 BALL_NP:
 	.word   28,10,13,0
-	.long   09d4f537H
+	.long   09d7a57cH
 	.word   03000H
 	.long   BAST_Y_P
 GRIFFIN:
 	.word   41,10,20,0
-	.long   09d4f87fH
+	.long   09d7a8c4H
 	.word   03000H
 	.long   BAST_Y_P
 HARDEN:
 	.word   44,10,21,0
-	.long   09d4fd4dH
+	.long   09d7ad92H
 	.word   03000H
 	.long   BAST_Y_P
 TATUM:
 	.word   39,10,19,0
-	.long   09d50275H
+	.long   09d7b2baH
 	.word   03000H
 	.long   BAST_Y_P
 MCHALE:
 	.word   44,10,21,0
-	.long   09d50707H
+	.long   09d7b74cH
 	.word   03000H
 	.long   BAST_Y_P
 MIDDLETON:
 	.word   60,10,29,0
-	.long   09d50c2fH
+	.long   09d7bc74H
 	.word   03000H
 	.long   BAST_Y_P
 ERVING:
 	.word   39,10,19,0
-	.long   09d51337H
+	.long   09d7c37cH
 	.word   03000H
 	.long   BAST_Y_P
 MCGRADY:
 	.word   54,10,26,0
-	.long   09d517c9H
+	.long   09d7c80eH
 	.word   03000H
 	.long   BAST_Y_P
 BEAL:
 	.word   28,10,13,0
-	.long   09d51e1dH
+	.long   09d7ce62H
 	.word   03000H
 	.long   BAST_Y_P
 ROSE_NP:
 	.word   29,10,14,0
-	.long   09d52165H
+	.long   09d7d1aaH
 	.word   03000H
 	.long   BAST_Y_P
 PAUL_NP:
 	.word   29,10,14,0
-	.long   09d524cbH
+	.long   09d7d510H
 	.word   03000H
 	.long   BAST_Y_P
 LEONARD:
 	.word   50,10,24,0
-	.long   09d52831H
+	.long   09d7d876H
 	.word   03000H
 	.long   BAST_Y_P
 NOWITZKI:
 	.word   52,10,25,0
-	.long   09d52e0dH
+	.long   09d7de52H
 	.word   03000H
 	.long   BAST_Y_P
 IRVING:
 	.word   36,10,17,0
-	.long   09d53425H
+	.long   09d7e46aH
 	.word   03000H
 	.long   BAST_Y_P
 PARISH:
 	.word   41,10,20,0
-	.long   09d5385dH
+	.long   09d7e8a2H
 	.word   03000H
 	.long   BAST_Y_P
 JOKIC:
 	.word   32,10,15,0
-	.long   09d53d2bH
+	.long   09d7ed70H
 	.word   03000H
 	.long   BAST_Y_P
 LAIMBE_NP:
 	.word   54,10,26,0
-	.long   09d540ebH
+	.long   09d7f130H
 	.word   03000H
 	.long   BAST_Y_P
 YOUNG:
 	.word   36,10,17,0
-	.long   09d5473fH
+	.long   09d7f784H
 	.word   03000H
 	.long   BAST_Y_P
 THOMPS_NP:
 	.word   59,10,29,0
-	.long   09d54b77H
+	.long   09d7fbbcH
 	.word   03000H
 	.long   BAST_Y_P
 HALIBURTON:
 	.word   68,10,33,0
-	.long   09d55261H
+	.long   09d802a6H
 	.word   03000H
 	.long   BAST_Y_P
 COUSINS:
 	.word   46,10,22,0
-	.long   09d55a59H
+	.long   09d80a9eH
 	.word   03000H
 	.long   BAST_Y_P
 BUTLER:
 	.word   42,10,20,0
-	.long   09d55fbdH
+	.long   09d81002H
 	.word   03000H
 	.long   BAST_Y_P
 WADE:
 	.word   32,10,15,0
-	.long   09d564a9H
+	.long   09d814eeH
 	.word   03000H
 	.long   BAST_Y_P
 BOSH:
 	.word   29,10,14,0
-	.long   09d56869H
+	.long   09d818aeH
 	.word   03000H
 	.long   BAST_Y_P
 MURRAY_NP:
 	.word   48,10,23,0
-	.long   09d56bcfH
+	.long   09d81c14H
 	.word   03000H
 	.long   BAST_Y_P
 ADEBAYO:
 	.word   51,10,25,0
-	.long   09d5716fH
+	.long   09d821b4H
 	.word   03000H
 	.long   BAST_Y_P
 DAVIS_NP:
 	.word   33,10,16,0
-	.long   09d57769H
+	.long   09d827aeH
 	.word   03000H
 	.long   BAST_Y_P
 ARTEST:
 	.word   44,10,21,0
-	.long   09d57b47H
+	.long   09d82b8cH
 	.word   03000H
 	.long   BAST_Y_P
 GEORGE_NP:
 	.word   42,10,20,0
-	.long   09d5806fH
+	.long   09d830b4H
 	.word   03000H
 	.long   BAST_Y_P
 ALDRIDGE:
 	.word   53,10,26,0
-	.long   09d5855bH
+	.long   09d835a0H
 	.word   03000H
 	.long   BAST_Y_P
 LILLARD:
 	.word   45,10,22,0
-	.long   09d58b91H
+	.long   09d83bd6H
 	.word   03000H
 	.long   BAST_Y_P
 MING:
 	.word   27,10,13,0
-	.long   09d590d7H
+	.long   09d8411cH
 	.word   03000H
 	.long   BAST_Y_P
 WESTBROOK:
 	.word   68,10,33,0
-	.long   09d59401H
+	.long   09d84446H
 	.word   03000H
 	.long   BAST_Y_P
 DUNCAN:
 	.word   44,10,21,0
-	.long   09d59bf9H
+	.long   09d84c3eH
 	.word   03000H
 	.long   BAST_Y_P
 WEMBANYAMA:
 	.word   80,10,39,0
-	.long   09d5a121H
+	.long   09d85166H
 	.word   03000H
 	.long   BAST_Y_P
 BOOKER:
 	.word   44,10,21,0
-	.long   09d5aa81H
+	.long   09d85ac6H
 	.word   03000H
 	.long   BAST_Y_P
 GINOBILI:
 	.word   44,10,21,0
-	.long   09d5afa9H
+	.long   09d85feeH
 	.word   03000H
 	.long   BAST_Y_P
 NASH:
 	.word   30,10,14,0
-	.long   09d5b4d1H
+	.long   09d86516H
 	.word   03000H
 	.long   BAST_Y_P
 MARAVICH:
 	.word   58,10,28,0
-	.long   09d5b855H
+	.long   09d8689aH
 	.word   03000H
 	.long   BAST_Y_P
 PARKER:
 	.word   46,10,22,0
-	.long   09d5bf21H
+	.long   09d86f66H
 	.word   03000H
 	.long   BAST_Y_P
 PIERCE_NP:
 	.word   38,10,18,0
-	.long   09d5c485H
+	.long   09d874caH
 	.word   03000H
 	.long   BAST_Y_P
 MITCHE_NP:
 	.word   52,10,25,0
-	.long   09d5c8f9H
+	.long   09d8793eH
 	.word   03000H
 	.long   BAST_Y_P
 CARTER:
 	.word   45,10,22,0
-	.long   09d5cf11H
+	.long   09d87f56H
 	.word   03000H
 	.long   BAST_Y_P
 WORTHY_NP:
 	.word   47,10,23,0
-	.long   09d5d457H
+	.long   09d8849cH
 	.word   03000H
 	.long   BAST_Y_P
 GASOL:
 	.word   36,10,17,0
-	.long   09d5d9d9H
+	.long   09d88a1eH
 	.word   03000H
 	.long   BAST_Y_P
 THOMAS_NP:
 	.word   46,10,22,0
-	.long   09d5de11H
+	.long   09d88e56H
 	.word   03000H
 	.long   BAST_Y_P
 MALONE_NP:
 	.word   44,10,21,0
-	.long   09d5e375H
+	.long   09d893baH
 	.word   03000H
 	.long   BAST_Y_P
 GILGEOUS:
 	.word   64,20,31,10
-	.long   09d5e89dH
+	.long   09d898e2H
 	.word   03000H
 	.long   BAST_Y_P
 MORANT:
 	.word   47,10,23,0
-	.long   09d5f79dH
+	.long   09d8a7e2H
 	.word   03000H
 	.long   BAST_Y_P
 ROBERT_NP:
 	.word   65,10,32,0
-	.long   09d5fd1fH
+	.long   09d8ad64H
 	.word   03000H
 	.long   BAST_Y_P
 BANE:
 	.word   29,10,14,0
-	.long   09d604bdH
+	.long   09d8b502H
 	.word   03000H
 	.long   BAST_Y_P
 BILLUPS:
 	.word   44,10,21,0
-	.long   09d60823H
+	.long   09d8b868H
 	.word   03000H
 	.long   BAST_Y_P
 WALLAC_NP:
 	.word   52,10,25,0
-	.long   09d60d4bH
+	.long   09d8bd90H
 	.word   03000H
 	.long   BAST_Y_P
 DAUGHE_NP:
 	.word   65,10,32,0
-	.long   09d61363H
+	.long   09d8c3a8H
 	.word   03000H
 	.long   BAST_Y_P
 BRUNSON:
 	.word   51,10,25,0
-	.long   09d61b01H
+	.long   09d8cb46H
 	.word   03000H
 	.long   BAST_Y_P
 DEROZAN:
 	.word   50,10,24,0
-	.long   09d620fbH
+	.long   09d8d140H
 	.word   03000H
 	.long   BAST_Y_P
 WEBB_NP:
 	.word   31,10,15,0
-	.long   09d626d7H
+	.long   09d8d71cH
 	.word   03000H
 	.long   BAST_Y_P
 BOGUES:
 	.word   42,10,20,0
-	.long   09d62a79H
+	.long   09d8dabeH
 	.word   03000H
 	.long   BAST_Y_P
 KORVER:
 	.word   45,10,22,0
-	.long   09d62f65H
+	.long   09d8dfaaH
 	.word   03000H
 	.long   BAST_Y_P
 JAMES_NP:
 	.word   37,10,18,0
-	.long   09d634abH
+	.long   09d8e4f0H
 	.word   03000H
 	.long   BAST_Y_P
 ANTETOKO:
 	.word   86,10,42,0
-	.long   09d63901H
+	.long   09d8e946H
 	.word   03000H
 	.long   BAST_Y_P
 CURRY_NP:
 	.word   38,10,18,0
-	.long   09d64315H
+	.long   09d8f35aH
 	.word   03000H
 	.long   BAST_Y_P
 ABDULJAB:
 	.word   84,10,41,0
-	.long   09d64789H
+	.long   09d8f7ceH
 	.word   03000H
 	.long   BAST_Y_P
 DONCIC_NP:
 	.word   39,10,19,0
-	.long   09d65161H
+	.long   09d901a6H
 	.word   03000H
 	.long   BAST_Y_P
 MGASOL:
 	.word   37,10,18,0
-	.long   09d655f3H
+	.long   09d90638H
 	.word   03000H
 	.long   BAST_Y_P
 CHAMBERLAIN:
 	.word   77,10,38,0
-	.long   09d65a49H
+	.long   09d90a8eH
 	.word   03000H
 	.long   BAST_Y_P
 FRAZIER:
 	.word   46,10,22,0
-	.long   09d6634fH
+	.long   09d91394H
 	.word   03000H
 	.long   BAST_Y_P
 JORDAN_NP:
 	.word   44,10,21,0
-	.long   09d668b3H
+	.long   09d918f8H
 	.word   03000H
 	.long   BAST_Y_P
 RANDOL_NP:
 	.word   58,10,28,0
-	.long   09d66ddbH
+	.long   09d91e20H
 	.word   03000H
 	.long   BAST_Y_P
 DT_JORDAN:
 	.word   43,10,20,0
-	.long   09d4b06dH
+	.long   09d760b2H
 	.word   03000H
 	.long   BAST_Y_P
 DT_MAGIC:
 	.word   49,10,23,0
-	.long   09d674a7H
+	.long   09d924ecH
 	.word   03000H
 	.long   BAST_Y_P
 DT_BIRD:
 	.word   25,10,10,0
-	.long   09d4bf13H
+	.long   09d76f58H
 	.word   03000H
 	.long   BAST_Y_P
 DT_BARKLEY:
 	.word   50,10,24,0
-	.long   09d67a65H
+	.long   09d92aaaH
 	.word   03000H
 	.long   BAST_Y_P
 DT_EWING:
 	.word   34,10,16,0
-	.long   09d68041H
+	.long   09d93086H
 	.word   03000H
 	.long   BAST_Y_P
 city_drm:
 	.word   76,10,0,0
-	.long   09d6843dH
+	.long   09d93482H
 	.word   02000H
 	.long   BAST_Y_P
 DREAM:
 	.word   151,22,0,0
-	.long   09d68a2dH
+	.long   09d93a72H
 	.word   06000H
 	.long   BST18Y_P
 DWEST:
 	.word   31,10,15,0
-	.long   09d6d809H
+	.long   09d9884eH
 	.word   03000H
 	.long   BAST_Y_P
 HOLIDAY:
 	.word   49,10,25,0
-	.long   09d6dbabH
+	.long   09d98bf0H
 	.word   03000H
 	.long   BAST_Y_P
 city_nop:
 	.word   75,10,0,0
-	.long   09d6e169H
+	.long   09d991aeH
 	.word   03000H
 	.long   BAST_Y_P
 NOLA:
 	.word   162,22,0,0
-	.long   09d6ea33H
+	.long   09d99a78H
 	.word   06000H
 	.long   BST18Y_P
 city_mem:
 	.word   52,10,0,0
-	.long   09d73dbbH
+	.long   09d9ee00H
 	.word   03000H
 	.long   BAST_Y_P
 MEMPH:
 	.word   101,22,0,0
-	.long   09d743d3H
+	.long   09d9f418H
 	.word   06000H
 	.long   BST18Y_P
 city_bkn:
 	.word   56,10,0,0
-	.long   09d777e7H
+	.long   09da282cH
 	.word   03000H
 	.long   BAST_Y_P
 BRKLN:
 	.word   130,22,0,0
-	.long   09d77e77H
+	.long   09da2ebcH
 	.word   06000H
 	.long   BST18Y_P
 PRESSRAND:
 	.word   173,12,85,5
-	.long   09d7c17fH
+	.long   09da71c4H
 	.word   04000H
 	.long   PRESS_P
 LANDON:
 	.word   43,10,21,0
-	.long   09d7e1efH
+	.long   09da9234H
 	.word   03000H
 	.long   BAST_Y_P
 GREYSON:
 	.word   50,10,24,0
-	.long   09d7e6f9H
+	.long   09da973eH
 	.word   03000H
 	.long   BAST_Y_P
 EMME:
 	.word   31,10,15,0
-	.long   09d7ecd5H
+	.long   09da9d1aH
 	.word   03000H
 	.long   BAST_Y_P
 BARKLEY:
 	.word   50,10,24,0
-	.long   09d67a65H
+	.long   09d92aaaH
 	.word   03000H
 	.long   BAST_Y_P
 PORTER:
 	.word   42,10,20,0
-	.long   09d7f077H
+	.long   09daa0bcH
 	.word   03000H
 	.long   BAST_Y_P
 MAJERLE:
 	.word   49,10,23,0
-	.long   09d7f563H
+	.long   09daa5a8H
 	.word   03000H
 	.long   BAST_Y_P
 WILKINS:
 	.word   45,10,21,0
-	.long   09d7fb21H
+	.long   09daab66H
 	.word   03000H
 	.long   BAST_Y_P
 JOHNSON_M:
 	.word   49,10,23,0
-	.long   09d674a7H
+	.long   09d924ecH
 	.word   03000H
 	.long   BAST_Y_P
 	.TEXT
